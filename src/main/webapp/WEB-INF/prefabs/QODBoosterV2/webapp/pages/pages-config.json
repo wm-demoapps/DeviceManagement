@@ -1,0 +1,18 @@
+[ {
+  "name" : "Main",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "SliderPartial",
+  "type" : "PARTIAL",
+  "params" : [ {
+    "name" : "timeselection",
+    "type" : "string"
+  }, {
+    "name" : "durationminutesdata",
+    "type" : "string"
+  }, {
+    "name" : "durationhoursdata",
+    "type" : "string"
+  } ]
+} ]

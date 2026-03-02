@@ -1,0 +1,6 @@
+{
+  "id" : "qrGetAllDeviceCategoriesType",
+  "type" : "RestService",
+  "title" : "qrGetAllDeviceCategoriesType",
+  "mockEnabled" : false
+}

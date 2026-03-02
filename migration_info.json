@@ -1,0 +1,10 @@
+{
+  "migrationTaskDetailsList" : [ {
+    "onReleaseVersion" : "11.15",
+    "migrationVersion" : 1115.02,
+    "migrationMessages" : [ {
+      "msg" : "Removed prefabProperties.properties from the [{}] prefabs, as this file is no longer used",
+      "args" : [ "QODBoosterV2, QoS_Profiles, Secure_Auth" ]
+    } ]
+  } ]
+}

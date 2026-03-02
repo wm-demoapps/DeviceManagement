@@ -1,0 +1,34 @@
+{
+  "endpointAddress" : "https://devicemanagementservice-develop.onwavemaker.com/services/DeviceManagement/DeviceCategory",
+  "method" : "GET",
+  "headers" : { },
+  "redirectEnabled" : true,
+  "requestBody" : "",
+  "queryParams" : {
+    "size" : "20",
+    "page" : "1"
+  },
+  "authDetails" : null,
+  "contentType" : "application/json",
+  "multiParamInfoList" : [ ],
+  "urlBasePath" : "/services",
+  "sampleHttpResponseDetails" : {
+    "statusCode" : 200,
+    "headers" : {
+      "Date" : [ "Fri, 13 Feb 2026 07:08:43 GMT" ],
+      "Content-Type" : [ "application/json;charset=UTF-8" ],
+      "Transfer-Encoding" : [ "chunked" ],
+      "Connection" : [ "keep-alive" ],
+      "X-WM-Request-Track-Id" : [ "app.tXE6kNvs" ],
+      "Cache-Control" : [ "max-age=0" ],
+      "X-XSS-Protection" : [ "1" ],
+      "Content-Security-Policy" : [ "frame-ancestors 'self'" ],
+      "X-Content-Type-Options" : [ "nosniff" ],
+      "Vary" : [ "Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers" ],
+      "Server-Timing" : [ "server;dur=10" ],
+      "ETag" : [ "\"0ac41129b4bb8bf70dd6fbf2c4d0b229b\"" ]
+    },
+    "responseBody" : "{\"content\":[{\"deviceCategoryId\":1,\"name\":\"Vehicle Tracking\"}],\"last\":true,\"totalPages\":1,\"totalElements\":6,\"sort\":[],\"first\":true,\"size\":20,\"number\":0,\"numberOfElements\":6,\"empty\":false}",
+    "convertedResponse" : null
+  }
+}

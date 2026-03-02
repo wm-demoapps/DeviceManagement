@@ -1,0 +1,254 @@
+{
+  "displayName" : "QODBoosterV2",
+  "group" : "",
+  "iconUrl" : "/resources/images/imagelists/prefab-icon.png",
+  "resources" : {
+    "styles" : [ "/pages/Main/Main.css" ],
+    "scripts" : [ ]
+  },
+  "properties" : {
+    "qodsize" : {
+      "type" : "object",
+      "displayName" : "Qodsize",
+      "description" : "This is used to show the uplink and downlink speed ranges for the qod.",
+      "bindable" : "in-bound",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "showuplink" : {
+      "type" : "boolean",
+      "displayName" : "Showuplink",
+      "description" : "This property is used to show or hide the uplink speed while requesting the QOD session.",
+      "bindable" : "in-bound",
+      "value" : true,
+      "widget" : "checkbox",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "showdownlink" : {
+      "type" : "boolean",
+      "displayName" : "Showdownlink",
+      "description" : "This property is used to show or hide the downlink speed while requesting the QOD session.",
+      "bindable" : "in-bound",
+      "value" : true,
+      "widget" : "checkbox",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "durationtimedata" : {
+      "type" : "object",
+      "displayName" : "Durationtimedata",
+      "description" : "This property used to show the duration time values.",
+      "bindable" : "in-bound",
+      "widget" : "string",
+      "show" : "bind:showtiomeselection",
+      "showAt" : "",
+      "disabled" : false
+    },
+    "showtiomeselection" : {
+      "type" : "boolean",
+      "displayName" : "Showtiomeselection",
+      "description" : "This property is used to show or hide the time values\n",
+      "bindable" : "in-bound",
+      "value" : true,
+      "widget" : "checkbox",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "showcustom" : {
+      "type" : "boolean",
+      "displayName" : "Showcustom",
+      "description" : "This property is used to show or hide the custom option in the duration section.",
+      "bindable" : "in-bound",
+      "value" : "",
+      "widget" : "checkbox",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "selecteduplink" : {
+      "type" : "string",
+      "displayName" : "Selecteduplink",
+      "description" : "This property is used to store the selected uplink option.",
+      "bindable" : "out-bound",
+      "widget" : "string",
+      "show" : false,
+      "showAt" : "",
+      "disabled" : true
+    },
+    "selecteddownlink" : {
+      "type" : "string",
+      "displayName" : "Selecteddownlink",
+      "description" : "This property is used to store the selected downlink option.",
+      "bindable" : "out-bound",
+      "widget" : "string",
+      "show" : false,
+      "showAt" : "",
+      "disabled" : true
+    },
+    "selectedduration" : {
+      "type" : "string",
+      "displayName" : "Selectedduration",
+      "description" : "This Property is used to store the selected duration.",
+      "bindable" : "out-bound",
+      "widget" : "string",
+      "show" : false,
+      "showAt" : "",
+      "disabled" : true
+    },
+    "phonenumber" : {
+      "type" : "string",
+      "displayName" : "phonenumber",
+      "description" : "phonenumber",
+      "bindable" : "in-bound",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "deviceipv4address" : {
+      "type" : "string",
+      "displayName" : "Deviceipv4address",
+      "description" : "deviceipv4address",
+      "bindable" : "in-bound",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "devicename" : {
+      "type" : "string",
+      "displayName" : "Devicename",
+      "description" : "DeviceName",
+      "bindable" : "in-bound",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "defaultuplinkspeed" : {
+      "type" : "string",
+      "displayName" : "Defaultuplinkspped",
+      "description" : "Default uplink speed",
+      "bindable" : "in-bound",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "defaultdownlinkspeed" : {
+      "type" : "string",
+      "displayName" : "Defaultdownlinkspeed",
+      "description" : "defaultDownlinkspeed",
+      "bindable" : "in-bound",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "networkaccessidentifier" : {
+      "type" : "string",
+      "displayName" : "Networkaccessidentifier",
+      "description" : "device networkaccessidentifier",
+      "bindable" : "in-bound",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "isnac" : {
+      "type" : "boolean",
+      "displayName" : "Isnac",
+      "description" : "This property shows which api needs to trigger NAC or mountebank.",
+      "bindable" : "in-bound",
+      "widget" : "checkbox",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "progressbarview" : {
+      "type" : "boolean",
+      "displayName" : "Progressbarview",
+      "description" : "this property shows whether the progress bar view enabled or not",
+      "bindable" : "in-bound",
+      "widget" : "checkbox",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "showlegend" : {
+      "type" : "boolean",
+      "displayName" : "Showl egend",
+      "description" : "This property is used to show the QOD size ranges.",
+      "bindable" : "in-bound",
+      "widget" : "checkbox",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    }
+  },
+  "events" : {
+    "onApisuccess" : {
+      "description" : "callback action which will triggered on success of API call.",
+      "eventData" : "",
+      "displayName" : "Apisuccess"
+    },
+    "onApierror" : {
+      "description" : "callback action which will triggered on error of API call.",
+      "eventData" : "",
+      "displayName" : "Apierror"
+    },
+    "onAlertclose" : {
+      "description" : "callback action which will triggered close button",
+      "eventData" : "",
+      "displayName" : "Alertclose"
+    }
+  },
+  "methods" : {
+    "setI18N" : {
+      "description" : "This method is used to override the required i18n labels.",
+      "parameters" : [ {
+        "name" : "labelNameValuePair",
+        "type" : "any",
+        "description" : "label name value pair to replace"
+      } ],
+      "returnType" : "void",
+      "example" : ""
+    },
+    "setuplinkdownlinkDataset" : {
+      "description" : "This method is used to set the values for uplink and downlink ranges.",
+      "parameters" : [ {
+        "name" : "uplinkdownlinkdata",
+        "type" : "any",
+        "description" : "uplinkdownlinkdata"
+      } ],
+      "returnType" : "void",
+      "example" : ""
+    },
+    "setDefalutValues" : {
+      "description" : "This Method is used to set the default uplink and downlink speed",
+      "parameters" : [ {
+        "name" : "uplinkdownlinkspped",
+        "type" : "any",
+        "description" : ""
+      } ],
+      "returnType" : "void",
+      "example" : ""
+    },
+    "PrepareRequestBody" : {
+      "description" : "this methos preapres the request body for QOD.",
+      "parameters" : [ {
+        "name" : "request",
+        "type" : "any",
+        "description" : ""
+      } ],
+      "returnType" : "void",
+      "example" : ""
+    }
+  }
+}

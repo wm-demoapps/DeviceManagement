@@ -1,0 +1,222 @@
+{
+  "basePath" : "${rest.CreateQOD.basepath}",
+  "paths" : {
+    "" : {
+      "post" : {
+        "x-WM-METHOD_NAME" : "invoke",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY",
+        "produces" : [ "application/json" ],
+        "operationId" : "CreateQOD_invoke",
+        "responses" : {
+          "200" : {
+            "schema" : {
+              "$ref" : "#/definitions/RootResponse"
+            },
+            "description" : "Success"
+          }
+        },
+        "parameters" : [ {
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "in" : "header",
+          "name" : "X-RapidAPI-Host",
+          "format" : "string",
+          "description" : "X-RapidAPI-Host",
+          "type" : "string",
+          "items" : {
+            "type" : "string"
+          },
+          "x-WM-FULLY_QUALIFIED_TYPE" : "java.lang.String",
+          "required" : false,
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        }, {
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "in" : "header",
+          "name" : "Content-Type",
+          "format" : "string",
+          "description" : "Content-Type",
+          "type" : "string",
+          "items" : {
+            "type" : "string"
+          },
+          "x-WM-FULLY_QUALIFIED_TYPE" : "java.lang.String",
+          "required" : false,
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        }, {
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "in" : "header",
+          "name" : "X-RapidAPI-Key",
+          "format" : "string",
+          "description" : "X-RapidAPI-Key",
+          "type" : "string",
+          "items" : {
+            "type" : "string"
+          },
+          "x-WM-FULLY_QUALIFIED_TYPE" : "java.lang.String",
+          "required" : false,
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        }, {
+          "schema" : {
+            "$ref" : "#/definitions/RootRequest"
+          },
+          "in" : "body",
+          "name" : "RequestBody",
+          "description" : "RequestBody",
+          "x-WM-FULLY_QUALIFIED_TYPE" : "java.lang.Object",
+          "required" : false
+        } ],
+        "tags" : [ "CreateQOD" ],
+        "consumes" : [ "application/json" ]
+      },
+      "x-WM-BASE_PATH" : "",
+      "x-WM-TAG" : "CreateQOD",
+      "x-WM-RELATIVE_PATH" : "",
+      "x-WM-COMPLETE_PATH" : "${rest.CreateQOD.scheme}://${rest.CreateQOD.host}${rest.CreateQOD.basepath}"
+    }
+  },
+  "host" : "${rest.CreateQOD.host}",
+  "schemes" : [ "${rest.CreateQOD.scheme}" ],
+  "definitions" : {
+    "Response.device" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "CreateQOD.Response.device",
+      "x-WM-TAGS" : [ "CreateQOD" ],
+      "required" : [ "ipv4Address", "phoneNumber" ],
+      "properties" : {
+        "phoneNumber" : {
+          "type" : "string"
+        },
+        "ipv4Address" : {
+          "$ref" : "#/definitions/Response.ipv4Address"
+        }
+      }
+    },
+    "Request.device" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "CreateQOD.Request.device",
+      "x-WM-TAGS" : [ "CreateQOD" ],
+      "required" : [ "ipv4Address", "phoneNumber" ],
+      "properties" : {
+        "phoneNumber" : {
+          "type" : "string"
+        },
+        "ipv4Address" : {
+          "$ref" : "#/definitions/Request.ipv4Address"
+        }
+      }
+    },
+    "Request.applicationServer" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "CreateQOD.Request.applicationServer",
+      "x-WM-TAGS" : [ "CreateQOD" ],
+      "required" : [ "ipv4Address" ],
+      "properties" : {
+        "ipv4Address" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.ipv4Address" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "CreateQOD.Response.ipv4Address",
+      "x-WM-TAGS" : [ "CreateQOD" ],
+      "required" : [ "publicAddress", "publicPort" ],
+      "properties" : {
+        "publicPort" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "publicAddress" : {
+          "type" : "string"
+        }
+      }
+    },
+    "RootRequest" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "CreateQOD.RootRequest",
+      "x-WM-TAGS" : [ "CreateQOD" ],
+      "required" : [ "applicationServer", "device", "duration", "qosProfile" ],
+      "properties" : {
+        "duration" : {
+          "type" : "string"
+        },
+        "qosProfile" : {
+          "type" : "string"
+        },
+        "applicationServer" : {
+          "$ref" : "#/definitions/Request.applicationServer"
+        },
+        "device" : {
+          "$ref" : "#/definitions/Request.device"
+        }
+      }
+    },
+    "Response.applicationServer" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "CreateQOD.Response.applicationServer",
+      "x-WM-TAGS" : [ "CreateQOD" ],
+      "required" : [ "ipv4Address" ],
+      "properties" : {
+        "ipv4Address" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Request.ipv4Address" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "CreateQOD.Request.ipv4Address",
+      "x-WM-TAGS" : [ "CreateQOD" ],
+      "required" : [ "publicAddress", "publicPort" ],
+      "properties" : {
+        "publicPort" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "publicAddress" : {
+          "type" : "string"
+        }
+      }
+    },
+    "RootResponse" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "CreateQOD.RootResponse",
+      "x-WM-TAGS" : [ "CreateQOD" ],
+      "required" : [ "applicationServer", "device", "duration", "expiresAt", "qosProfile", "qosStatus", "sessionId", "startedAt" ],
+      "properties" : {
+        "duration" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "qosProfile" : {
+          "type" : "string"
+        },
+        "qosStatus" : {
+          "type" : "string"
+        },
+        "applicationServer" : {
+          "$ref" : "#/definitions/Response.applicationServer"
+        },
+        "startedAt" : {
+          "type" : "string"
+        },
+        "sessionId" : {
+          "type" : "string"
+        },
+        "device" : {
+          "$ref" : "#/definitions/Response.device"
+        },
+        "expiresAt" : {
+          "type" : "string"
+        }
+      }
+    }
+  },
+  "swagger" : "2.0",
+  "info" : {
+    "x-WM-USE_PROXY_FOR_WEB" : false,
+    "x-WM-USE_PROXY_FOR_MOBILE" : false,
+    "x-WM-API_ID" : "3494b7e9-04a3-44f0-93c6-539fcd042347",
+    "x-WM-SERVICE_ID" : "restService",
+    "version" : "2.0",
+    "x-WM-SERVICE_TYPE" : "RestService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "tags" : [ {
+    "name" : "CreateQOD",
+    "description" : "Rest service swagger documentation"
+  } ]
+}

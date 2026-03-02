@@ -1,0 +1,87 @@
+{
+  "h1" : {
+    "font-size" : {
+      "value" : "36px"
+    },
+    "font-family" : {
+      "value" : "DMSans-SemiBold"
+    }
+  },
+  "h2" : {
+    "font-size" : {
+      "value" : "24px"
+    }
+  },
+  "h3" : {
+    "font-size" : {
+      "value" : "20px"
+    }
+  },
+  "h4" : {
+    "font-size" : {
+      "value" : "18px"
+    }
+  },
+  "h5" : {
+    "font-size" : {
+      "value" : "14px"
+    }
+  },
+  "h6" : {
+    "font-size" : {
+      "value" : "12px"
+    }
+  },
+  "body" : {
+    "large" : {
+      "font-size" : {
+        "value" : "16px"
+      }
+    },
+    "medium" : {
+      "font-size" : {
+        "value" : "14px"
+      }
+    },
+    "small" : {
+      "font-size" : {
+        "value" : "12px"
+      }
+    }
+  },
+  "label" : {
+    "large" : {
+      "font-size" : {
+        "value" : "14px"
+      }
+    },
+    "medium" : {
+      "font-size" : {
+        "value" : "13px"
+      }
+    },
+    "small" : {
+      "font-size" : {
+        "value" : "11px"
+      }
+    }
+  },
+  "p" : {
+    "font-size" : {
+      "value" : "10px"
+    }
+  },
+  "font" : {
+    "family" : {
+      "brand" : {
+        "value" : "DMSans"
+      },
+      "plain" : {
+        "value" : "DMSans"
+      },
+      "backup" : {
+        "value" : "Roboto"
+      }
+    }
+  }
+}

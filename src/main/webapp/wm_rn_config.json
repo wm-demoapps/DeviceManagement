@@ -1,0 +1,34 @@
+{
+  "author" : {
+    "name" : "P K",
+    "href" : "",
+    "email" : "praveen.kolan@wavemaker.com"
+  },
+  "buildMode" : "DEV",
+  "icon" : {
+    "src" : "resources/assets/icon.png",
+    "width" : 1024,
+    "height" : 1024
+  },
+  "id" : "com.wavemaker.devicemanagement_prism",
+  "name" : "DeviceManagement_Prism",
+  "platformConfigs" : [ ],
+  "plugins" : [ {
+    "name" : "expo-local-authentication",
+    "spec" : "14.0.1",
+    "variable" : [ ]
+  } ],
+  "preferences" : {
+    "enableHermes" : true,
+    "enableDesignTokens" : true
+  },
+  "serverPath" : "{{DEVELOPMENT_URL}}",
+  "splash" : {
+    "src" : "resources/assets/splash.png",
+    "width" : 1284,
+    "height" : 2778
+  },
+  "version" : "0.0.1",
+  "loader" : "skeleton",
+  "enableWebPreview" : true
+}

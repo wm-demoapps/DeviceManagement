@@ -1,0 +1,61 @@
+{
+  "dbGetCategories" : {
+    "_id" : "wm-dbGetCategories-wm.ServiceVariable-1770966753991",
+    "name" : "dbGetCategories",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "size",
+      "value" : "20",
+      "type" : "string"
+    }, {
+      "target" : "page",
+      "value" : "1",
+      "type" : "string"
+    } ],
+    "type" : "GetAllDeviceCategory.RootResponse",
+    "service" : "GetAllDeviceCategory",
+    "operation" : "invoke",
+    "operationId" : "GetAllDeviceCategory_invoke",
+    "operationType" : "get",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onSuccess" : "dbGetCategoriesonSuccess(variable, data, options)",
+    "startUpdate" : true,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "GetAllDeviceCategory"
+  },
+  "stvListLabelData" : {
+    "_id" : "wm-stvListLabelData-wm.Variable-1770806582074",
+    "name" : "stvListLabelData",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "name" : "all",
+      "category" : "totalDevice",
+      "dataValue" : "All"
+    }, {
+      "name" : "online",
+      "category" : "connectedCount",
+      "dataValue" : "Online"
+    }, {
+      "name" : "offline",
+      "category" : "connectedCount",
+      "dataValue" : "Offline"
+    }, {
+      "name" : "alerts",
+      "category" : "alertCount",
+      "dataValue" : "Alerts"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  }
+}

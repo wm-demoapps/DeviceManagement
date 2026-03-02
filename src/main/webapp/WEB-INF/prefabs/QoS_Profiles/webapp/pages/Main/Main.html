@@ -1,0 +1,48 @@
+<wm-prefab-container name="prefab_container1">
+    <wm-layoutgrid name="layoutgrid1">
+        <wm-gridrow name="gridrow4">
+            <wm-gridcolumn columnwidth="6" name="gridcolumn6">
+                <wm-label padding="unset" class="p" type="p" name="QoS_Header_Label"
+                    caption="bind:appLocale.QoS_Profile_Header" show="false"></wm-label>
+            </wm-gridcolumn>
+            <wm-gridcolumn columnwidth="6" name="gridcolumn7"></wm-gridcolumn>
+        </wm-gridrow>
+        <wm-gridrow name="gridrow1"></wm-gridrow>
+        <wm-gridrow name="gridrow2">
+            <wm-gridcolumn columnwidth="12" name="gridcolumn3">
+                <wm-custom name="customqosprofiles" uplinkspeedparam="bind:uplinkspeed"
+                    downlinkspeedparam="bind:downlinkspeed" showdownlinkparam="bind:showdownlink"
+                    showuplinkparam="bind:showuplink" show="false"></wm-custom>
+                <wm-linearlayout direction="row" spacing="4" padding="4px" name="linearlayout2">
+                    <wm-linearlayoutitem name="linearlayoutitem4" flexgrow="1">
+                        <wm-container name="downlinkContainer"
+                            show="bind:Variables.stvConfigurationVariable.dataSet.showdownlink">
+                            <wm-label padding="unset" class="p" type="p" name="downlinkheaderLabel"
+                                caption="bind:appLocale.DownLink_Header_Label" show="false"></wm-label>
+                            <wm-custom name="downlinkCustom"
+                                headershowparam="bind:Variables.stvConfigurationVariable.dataSet.downlinkheadershow"
+                                headertitleparam="bind:Variables.stvConfigurationVariable.dataSet.downlinkheadertitle"
+                                downlinkspeedparam="bind:downlinkspeed"
+                                iconparam="bind:Variables.stvConfigurationVariable.dataSet.downlinkicon"
+                                speedparam="bind:Variables.stvdownlinkSpeed.dataSet.dataValue"></wm-custom>
+                        </wm-container>
+                    </wm-linearlayoutitem>
+                    <wm-linearlayoutitem flexgrow="1" name="linearlayoutitem5">
+                        <wm-container name="uplinkContainer"
+                            show="bind:Variables.stvConfigurationVariable.dataSet.showuplink">
+                            <wm-label padding="unset" class="p" type="p" name="uplinkHeaderLabel"
+                                caption="bind:appLocale.Uplink_Heder_Label" show="false"></wm-label>
+                            <wm-custom name="uplinkCustom"
+                                headershowparam="bind:Variables.stvConfigurationVariable.dataSet.uplinkheaderShow"
+                                headertitleparam="bind:Variables.stvConfigurationVariable.dataSet.uplinkheadertitle"
+                                downlinkspeedparam="Enter Value"
+                                iconparam="bind:Variables.stvConfigurationVariable.dataSet.uplinkicon"
+                                speedparam="bind:Variables.stvuplinkSpeed.dataSet.dataValue"
+                                uplinkspeedparam="bind:uplinkspeed"></wm-custom>
+                        </wm-container>
+                    </wm-linearlayoutitem>
+                </wm-linearlayout>
+            </wm-gridcolumn>
+        </wm-gridrow>
+    </wm-layoutgrid>
+</wm-prefab-container>

@@ -1,0 +1,106 @@
+{
+  "mvDurationData" : {
+    "_id" : "wm-mvDurationData-wm.Variable-1770894503954",
+    "name" : "mvDurationData",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "displayName" : "30 minutes",
+      "Value" : "30"
+    }, {
+      "displayName" : "1 hour",
+      "Value" : "60"
+    }, {
+      "displayName" : "2 hours",
+      "Value" : "120"
+    }, {
+      "displayName" : "Custom",
+      "Value" : "0"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "mvQodSizes" : {
+    "_id" : "wm-mvQodSizes-wm.Variable-1770894471223",
+    "name" : "mvQodSizes",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "displayName" : "small",
+      "value" : "s"
+    }, {
+      "displayName" : "medium",
+      "value" : "m"
+    }, {
+      "displayName" : "large",
+      "value" : "l"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvQodProfileAssetDetails" : {
+    "_id" : "wm-stvQodProfileAssetDetails-wm.Variable-1770899489572",
+    "name" : "stvQodProfileAssetDetails",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "assetname" : "",
+      "assetid" : ""
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvQodProfileConfigarationDetails" : {
+    "_id" : "wm-stvQodProfileConfigarationDetails-wm.Variable-1770899518904",
+    "name" : "stvQodProfileConfigarationDetails",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "showuplink" : true,
+      "showdownlink" : true,
+      "uplinkheadertitle" : "UpLink",
+      "uplinkheaderShow" : false,
+      "uplinkicon" : "bolt",
+      "downlinkheadertitle" : "Downlink",
+      "downlinkheadershow" : false,
+      "downlinkicon" : "bolt"
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvQodProfileNacSpecificDetails" : {
+    "_id" : "wm-stvQodProfileNacSpecificDetails-wm.Variable-1770899543656",
+    "name" : "stvQodProfileNacSpecificDetails",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "device" : {
+        "phoneNumber" : "9123456789",
+        "networkAccessIdentifier" : "",
+        "ipv4Address" : {
+          "publicAddress" : "",
+          "privateAddress" : "",
+          "publicPort" : ""
+        },
+        "ipv6Address" : ""
+      }
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  }
+}

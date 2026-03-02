@@ -1,0 +1,1445 @@
+{
+  "appInfo" : {
+    "_id" : "wm-getAppInfo-wm.DeviceVariable-1444134876543",
+    "name" : "appInfo",
+    "owner" : "App",
+    "category" : "wm.DeviceVariable",
+    "dataBinding" : [ ],
+    "service" : "device",
+    "operation" : "getAppInfo",
+    "dataSet" : {
+      "appversion" : "X.X.X",
+      "cordovaversion" : "X.X.X"
+    },
+    "startUpdate" : true
+  },
+  "appNotification" : {
+    "_id" : "wm-appErrorHandler-wm.NotificationVariable-1454664620943",
+    "name" : "appNotification",
+    "owner" : "App",
+    "category" : "wm.NotificationVariable",
+    "dataBinding" : [ {
+      "target" : "class",
+      "value" : "Error",
+      "type" : "list"
+    }, {
+      "target" : "toasterPosition",
+      "value" : "bottom right",
+      "type" : "list"
+    } ],
+    "operation" : "toast"
+  },
+  "deviceInfo" : {
+    "_id" : "wm-deviceInfo-getDeviceInfo-wm.DeviceVariable-1444134852623",
+    "name" : "deviceInfo",
+    "owner" : "App",
+    "category" : "wm.DeviceVariable",
+    "dataBinding" : [ ],
+    "service" : "device",
+    "operation" : "getDeviceInfo",
+    "dataSet" : {
+      "connectionType" : "NONE",
+      "deviceModel" : "DEVICEMODEL",
+      "os" : "DEVICEOS",
+      "osVersion" : "X.X.X",
+      "deviceUUID" : "DEVICEUUID"
+    },
+    "startUpdate" : true
+  },
+  "DeviseListPartialData" : {
+    "_id" : "wm-DeviseListPartialData-wm.Variable-1770967708978",
+    "name" : "DeviseListPartialData",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "goToPage_DashBoard" : {
+    "_id" : "wm-goToPage_DashBoard-wm.NavigationVariable-1770972237132",
+    "name" : "goToPage_DashBoard",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "DashBoard",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_DeviceDetails" : {
+    "_id" : "wm-goToPage_DeviceDetails-wm.NavigationVariable-1770802108633",
+    "name" : "goToPage_DeviceDetails",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "DeviceDetails",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_DeviceListPartial" : {
+    "_id" : "wm-goToPage_DeviceListPartial-wm.NavigationVariable-1770964921135",
+    "name" : "goToPage_DeviceListPartial",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "DeviceListPartial",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_Devices" : {
+    "_id" : "wm-goToPage_Devices-wm.NavigationVariable-1770805930474",
+    "name" : "goToPage_Devices",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "Devices",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_Login" : {
+    "_id" : "wm-goToPage_Login-wm.NavigationVariable-1770900885227",
+    "name" : "goToPage_Login",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "Login",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_Main" : {
+    "_id" : "wm-wm.NavigationVariable1389180517517",
+    "name" : "goToPage_Main",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "operation" : "gotoPage",
+    "pageName" : "Main"
+  },
+  "stvAlertsAllCategories" : {
+    "_id" : "wm-stvAlertsAllCategories-wm.Variable-1770966218955",
+    "name" : "stvAlertsAllCategories",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvCategories" : {
+    "_id" : "wm-stvCategories-wm.Variable-1770966425354",
+    "name" : "stvCategories",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : { },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvCurrentLocation" : {
+    "_id" : "wm-stvCurrentLocation-wm.Variable-1770805693752",
+    "name" : "stvCurrentLocation",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "dataValue" : ""
+    },
+    "type" : "string",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvDeviceList" : {
+    "_id" : "wm-stvDeviceList-wm.Variable-1770807083012",
+    "name" : "stvDeviceList",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "deviceResponseList" : [ {
+        "device" : {
+          "deviceId" : 1,
+          "description" : "Celluar 4G Asset Tracker",
+          "categoryId" : 1,
+          "latitude" : "17.361259",
+          "longitude" : "78.473450",
+          "phoneNumber" : "9123456789",
+          "networkAccessIdentifier" : "VehTrk_0001",
+          "ipv6address" : "2001:db8:85a3:8d3:1319:8a2e:370:7344",
+          "ipv4address" : 1,
+          "imsi" : "100000000000001",
+          "brandId" : 1,
+          "deviceCategory" : {
+            "deviceCategoryId" : 1,
+            "name" : "Vehicle Tracking"
+          },
+          "brand" : {
+            "id" : 1,
+            "brandName" : "CalAmp",
+            "model" : "LMU-3030",
+            "type" : "Cellular 4G LTE Asset Tracler",
+            "categoryId" : 1,
+            "deviceCategory" : {
+              "deviceCategoryId" : 1,
+              "name" : "Vehicle Tracking"
+            }
+          },
+          "ipv4addressByIpv4address" : {
+            "id" : 1,
+            "publicAddress" : "117.35.4.105",
+            "publicPort" : "0"
+          }
+        },
+        "locationResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "lastLocationTime" : "2025-06-18T12:12:46.778442Z",
+            "area" : {
+              "areaType" : "CIRCLE",
+              "center" : {
+                "latitude" : 30.270914,
+                "longitude" : -97.744916
+              },
+              "radius" : 1000
+            }
+          }
+        },
+        "statusResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "connectivityStatus" : "NOT_CONNECTED_DATA"
+          }
+        },
+        "congestionResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : [ {
+            "timeIntervalStart" : "2025-06-17T11:09:52.950638",
+            "timeIntervalStop" : "2025-06-17T15:09:52.950638",
+            "congestionLevel" : "Low",
+            "confidenceLevel" : 30
+          } ]
+        },
+        "address" : "316, West 8th Street, Downtown, Austin, Travis..."
+      }, {
+        "device" : {
+          "deviceId" : 2,
+          "description" : "Celluar 4G Asset Tracker",
+          "categoryId" : 1,
+          "latitude" : "17.360561",
+          "longitude" : "78.473228",
+          "phoneNumber" : "9123456789",
+          "networkAccessIdentifier" : "VehTrk_0002",
+          "ipv6address" : "2002:db8:85a3:8d3:1319:8a2e:370:7345",
+          "ipv4address" : 2,
+          "imsi" : "100000000000002",
+          "brandId" : 1,
+          "deviceCategory" : {
+            "deviceCategoryId" : 1,
+            "name" : "Vehicle Tracking"
+          },
+          "brand" : {
+            "id" : 1,
+            "brandName" : "CalAmp",
+            "model" : "LMU-3030",
+            "type" : "Cellular 4G LTE Asset Tracler",
+            "categoryId" : 1,
+            "deviceCategory" : {
+              "deviceCategoryId" : 1,
+              "name" : "Vehicle Tracking"
+            }
+          },
+          "ipv4addressByIpv4address" : {
+            "id" : 2,
+            "publicAddress" : "117.35.4.106",
+            "publicPort" : "0"
+          }
+        },
+        "locationResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "lastLocationTime" : "2025-06-18T12:12:46.778442Z",
+            "area" : {
+              "areaType" : "CIRCLE",
+              "center" : {
+                "latitude" : 30.270282,
+                "longitude" : -97.741671
+              },
+              "radius" : 1000
+            }
+          }
+        },
+        "statusResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "connectivityStatus" : "CONNECTED_DATA"
+          }
+        },
+        "congestionResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : [ {
+            "timeIntervalStart" : "2025-06-17T11:09:52.950638",
+            "timeIntervalStop" : "2025-06-17T15:09:52.950638",
+            "congestionLevel" : "Medium",
+            "confidenceLevel" : 50
+          } ]
+        },
+        "address" : "809, Congress Avenue, Downtown, Austin, Travis..."
+      }, {
+        "device" : {
+          "deviceId" : 3,
+          "description" : "Celluar 4G Asset Tracker",
+          "categoryId" : 1,
+          "latitude" : "17.361923",
+          "longitude" : "78.472842",
+          "phoneNumber" : "9123456789",
+          "networkAccessIdentifier" : "VehTrk_0003",
+          "ipv6address" : "2003:db8:85a3:8d3:1319:8a2e:370:7346",
+          "ipv4address" : 3,
+          "imsi" : "100000000000003",
+          "brandId" : 1,
+          "deviceCategory" : {
+            "deviceCategoryId" : 1,
+            "name" : "Vehicle Tracking"
+          },
+          "brand" : {
+            "id" : 1,
+            "brandName" : "CalAmp",
+            "model" : "LMU-3030",
+            "type" : "Cellular 4G LTE Asset Tracler",
+            "categoryId" : 1,
+            "deviceCategory" : {
+              "deviceCategoryId" : 1,
+              "name" : "Vehicle Tracking"
+            }
+          },
+          "ipv4addressByIpv4address" : {
+            "id" : 3,
+            "publicAddress" : "117.35.4.107",
+            "publicPort" : "0"
+          }
+        },
+        "locationResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "lastLocationTime" : "2025-06-18T12:12:46.778442Z",
+            "area" : {
+              "areaType" : "CIRCLE",
+              "center" : {
+                "latitude" : 30.274793,
+                "longitude" : -97.738825
+              },
+              "radius" : 1000
+            }
+          }
+        },
+        "statusResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "connectivityStatus" : "NOT_CONNECTED_DATA"
+          }
+        },
+        "congestionResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : [ {
+            "timeIntervalStart" : "2025-06-17T11:09:52.950638",
+            "timeIntervalStop" : "2025-06-17T15:09:52.950638",
+            "congestionLevel" : "High",
+            "confidenceLevel" : 80
+          } ]
+        },
+        "address" : "Sam Houston Building, East 14th Street, Medica..."
+      }, {
+        "device" : {
+          "deviceId" : 4,
+          "description" : "Celluar 4G Asset Tracker",
+          "categoryId" : 1,
+          "latitude" : "17.371926",
+          "longitude" : "78.480347",
+          "phoneNumber" : "9123456789",
+          "networkAccessIdentifier" : "VehTrk_0004",
+          "ipv6address" : "2002:db8:85a3:8d3:1319:8a2e:370:7345",
+          "ipv4address" : 4,
+          "imsi" : "100000000000004",
+          "brandId" : 1,
+          "deviceCategory" : {
+            "deviceCategoryId" : 1,
+            "name" : "Vehicle Tracking"
+          },
+          "brand" : {
+            "id" : 1,
+            "brandName" : "CalAmp",
+            "model" : "LMU-3030",
+            "type" : "Cellular 4G LTE Asset Tracler",
+            "categoryId" : 1,
+            "deviceCategory" : {
+              "deviceCategoryId" : 1,
+              "name" : "Vehicle Tracking"
+            }
+          },
+          "ipv4addressByIpv4address" : {
+            "id" : 4,
+            "publicAddress" : "117.35.4.108",
+            "publicPort" : "0"
+          }
+        },
+        "locationResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "lastLocationTime" : "2025-06-18T12:12:46.778442Z",
+            "area" : {
+              "areaType" : "CIRCLE",
+              "center" : {
+                "latitude" : 30.263727,
+                "longitude" : -97.735181
+              },
+              "radius" : 1000
+            }
+          }
+        },
+        "statusResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "connectivityStatus" : "NOT_CONNECTED_DATA"
+          }
+        },
+        "congestionResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : [ {
+            "timeIntervalStart" : "2025-06-17T11:09:52.950638",
+            "timeIntervalStop" : "2025-06-17T15:09:52.950638",
+            "congestionLevel" : "Low",
+            "confidenceLevel" : 40
+          } ]
+        },
+        "address" : "Purple Heart Trail, East Cesar Chavez, Austin,..."
+      }, {
+        "device" : {
+          "deviceId" : 5,
+          "description" : "Celluar 4G Asset Tracker",
+          "categoryId" : 1,
+          "latitude" : "17.330955",
+          "longitude" : "78.467504",
+          "phoneNumber" : "9123456789",
+          "networkAccessIdentifier" : "VehTrk_0005",
+          "ipv6address" : "2002:db8:85a3:8d3:1319:8a2e:370:7345",
+          "ipv4address" : 5,
+          "imsi" : "100000000000005",
+          "brandId" : 1,
+          "deviceCategory" : {
+            "deviceCategoryId" : 1,
+            "name" : "Vehicle Tracking"
+          },
+          "brand" : {
+            "id" : 1,
+            "brandName" : "CalAmp",
+            "model" : "LMU-3030",
+            "type" : "Cellular 4G LTE Asset Tracler",
+            "categoryId" : 1,
+            "deviceCategory" : {
+              "deviceCategoryId" : 1,
+              "name" : "Vehicle Tracking"
+            }
+          },
+          "ipv4addressByIpv4address" : {
+            "id" : 5,
+            "publicAddress" : "117.35.4.109",
+            "publicPort" : "0"
+          }
+        },
+        "locationResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "lastLocationTime" : "2025-06-18T12:12:46.778442Z",
+            "area" : {
+              "areaType" : "CIRCLE",
+              "center" : {
+                "latitude" : 30.269011,
+                "longitude" : -97.73973
+              },
+              "radius" : 1000
+            }
+          }
+        },
+        "statusResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "connectivityStatus" : "CONNECTED_DATA"
+          }
+        },
+        "congestionResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : [ {
+            "timeIntervalStart" : "2025-06-17T11:09:52.950638",
+            "timeIntervalStop" : "2025-06-17T15:09:52.950638",
+            "congestionLevel" : "Medium",
+            "confidenceLevel" : 60
+          } ]
+        },
+        "address" : "716, San Jacinto Boulevard, Downtown, Austin, ..."
+      }, {
+        "device" : {
+          "deviceId" : 6,
+          "description" : "Celluar 4G Asset Tracker",
+          "categoryId" : 1,
+          "latitude" : "17.351",
+          "longitude" : "78.4484",
+          "phoneNumber" : "9123456789",
+          "networkAccessIdentifier" : "VehTrk_0006",
+          "ipv6address" : "2002:db8:85a3:8d3:1319:8a2e:370:7345",
+          "ipv4address" : 6,
+          "imsi" : "100000000000006",
+          "brandId" : 1,
+          "deviceCategory" : {
+            "deviceCategoryId" : 1,
+            "name" : "Vehicle Tracking"
+          },
+          "brand" : {
+            "id" : 1,
+            "brandName" : "CalAmp",
+            "model" : "LMU-3030",
+            "type" : "Cellular 4G LTE Asset Tracler",
+            "categoryId" : 1,
+            "deviceCategory" : {
+              "deviceCategoryId" : 1,
+              "name" : "Vehicle Tracking"
+            }
+          },
+          "ipv4addressByIpv4address" : {
+            "id" : 6,
+            "publicAddress" : "117.35.4.100",
+            "publicPort" : "0"
+          }
+        },
+        "locationResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "lastLocationTime" : "2025-06-18T12:12:46.778442Z",
+            "area" : {
+              "areaType" : "CIRCLE",
+              "center" : {
+                "latitude" : 30.263726,
+                "longitude" : -97.74231
+              },
+              "radius" : 1000
+            }
+          }
+        },
+        "statusResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "connectivityStatus" : "CONNECTED_DATA"
+          }
+        },
+        "congestionResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : [ {
+            "timeIntervalStart" : "2025-06-17T11:09:52.950638",
+            "timeIntervalStop" : "2025-06-17T15:09:52.950638",
+            "congestionLevel" : "High",
+            "confidenceLevel" : 90
+          } ]
+        },
+        "address" : "Austin Convention Center Parking Garage 2nd St..."
+      }, {
+        "device" : {
+          "deviceId" : 7,
+          "description" : "Body Worn Camera",
+          "categoryId" : 2,
+          "latitude" : "17.4106",
+          "longitude" : "78.4374",
+          "phoneNumber" : "9123456789",
+          "networkAccessIdentifier" : "WerCam_0001",
+          "ipv6address" : "2002:db8:85a3:8d3:1319:8a2e:370:7345",
+          "ipv4address" : 7,
+          "imsi" : "100000000000007",
+          "brandId" : 2,
+          "deviceCategory" : {
+            "deviceCategoryId" : 2,
+            "name" : "Wearable Camera"
+          },
+          "brand" : {
+            "id" : 2,
+            "brandName" : "Axon",
+            "model" : "Body 3",
+            "type" : "LTE-Enabled Body Worn Camera",
+            "categoryId" : 2,
+            "deviceCategory" : {
+              "deviceCategoryId" : 2,
+              "name" : "Wearable Camera"
+            }
+          },
+          "ipv4addressByIpv4address" : {
+            "id" : 7,
+            "publicAddress" : "117.35.5.105",
+            "publicPort" : "0"
+          }
+        },
+        "locationResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "lastLocationTime" : "2025-06-18T12:12:46.778442Z",
+            "area" : {
+              "areaType" : "CIRCLE",
+              "center" : {
+                "latitude" : 30.274747,
+                "longitude" : -97.743272
+              },
+              "radius" : 1000
+            }
+          }
+        },
+        "statusResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "connectivityStatus" : "NOT_CONNECTED_DATA"
+          }
+        },
+        "congestionResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : [ {
+            "timeIntervalStart" : "2025-06-17T11:09:52.950638",
+            "timeIntervalStop" : "2025-06-17T15:09:52.950638",
+            "congestionLevel" : "Low",
+            "confidenceLevel" : 30
+          } ]
+        },
+        "address" : "West 12th Street, West Sixth, Austin, Travis C..."
+      }, {
+        "device" : {
+          "deviceId" : 8,
+          "description" : "Body Worn Camera",
+          "categoryId" : 2,
+          "latitude" : "17.3763",
+          "longitude" : "78.4791",
+          "phoneNumber" : "9123456789",
+          "networkAccessIdentifier" : "WerCam_0002",
+          "ipv6address" : "2001:db8:85a3:8d3:1319:8a2e:370:7347",
+          "ipv4address" : 8,
+          "imsi" : "100000000000008",
+          "brandId" : 2,
+          "deviceCategory" : {
+            "deviceCategoryId" : 2,
+            "name" : "Wearable Camera"
+          },
+          "brand" : {
+            "id" : 2,
+            "brandName" : "Axon",
+            "model" : "Body 3",
+            "type" : "LTE-Enabled Body Worn Camera",
+            "categoryId" : 2,
+            "deviceCategory" : {
+              "deviceCategoryId" : 2,
+              "name" : "Wearable Camera"
+            }
+          },
+          "ipv4addressByIpv4address" : {
+            "id" : 8,
+            "publicAddress" : "117.35.5.106",
+            "publicPort" : "0"
+          }
+        },
+        "locationResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "lastLocationTime" : "2025-06-18T12:12:46.778442Z",
+            "area" : {
+              "areaType" : "CIRCLE",
+              "center" : {
+                "latitude" : 30.262234,
+                "longitude" : -97.741482
+              },
+              "radius" : 1000
+            }
+          }
+        },
+        "statusResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "connectivityStatus" : "CONNECTED_DATA"
+          }
+        },
+        "congestionResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : [ {
+            "timeIntervalStart" : "2025-06-17T11:09:52.950638",
+            "timeIntervalStop" : "2025-06-17T15:09:52.950638",
+            "congestionLevel" : "Medium",
+            "confidenceLevel" : 60
+          } ]
+        },
+        "address" : "Trinity Street, Rainey Street Historic Distric..."
+      }, {
+        "device" : {
+          "deviceId" : 9,
+          "description" : "Body Worn Camera",
+          "categoryId" : 2,
+          "latitude" : "17.3644",
+          "longitude" : "78.4816",
+          "phoneNumber" : "9123456789",
+          "networkAccessIdentifier" : "WerCam_0003",
+          "ipv6address" : "2001:db8:85a3:8d3:1319:8a2e:370:7348",
+          "ipv4address" : 9,
+          "imsi" : "100000000000009",
+          "brandId" : 2,
+          "deviceCategory" : {
+            "deviceCategoryId" : 2,
+            "name" : "Wearable Camera"
+          },
+          "brand" : {
+            "id" : 2,
+            "brandName" : "Axon",
+            "model" : "Body 3",
+            "type" : "LTE-Enabled Body Worn Camera",
+            "categoryId" : 2,
+            "deviceCategory" : {
+              "deviceCategoryId" : 2,
+              "name" : "Wearable Camera"
+            }
+          },
+          "ipv4addressByIpv4address" : {
+            "id" : 9,
+            "publicAddress" : "117.35.5.107",
+            "publicPort" : "0"
+          }
+        },
+        "locationResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "lastLocationTime" : "2025-06-18T12:12:46.778442Z",
+            "area" : {
+              "areaType" : "CIRCLE",
+              "center" : {
+                "latitude" : 30.272952,
+                "longitude" : -97.739884
+              },
+              "radius" : 1000
+            }
+          }
+        },
+        "statusResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "connectivityStatus" : "CONNECTED_DATA"
+          }
+        },
+        "congestionResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : [ {
+            "timeIntervalStart" : "2025-06-17T11:09:52.950638",
+            "timeIntervalStop" : "2025-06-17T15:09:52.950638",
+            "congestionLevel" : "High",
+            "confidenceLevel" : 80
+          } ]
+        },
+        "address" : "Tejano Monument, State Capitol Driveway, Downt..."
+      }, {
+        "device" : {
+          "deviceId" : 10,
+          "description" : "Body Worn Camera",
+          "categoryId" : 2,
+          "latitude" : "17.3649",
+          "longitude" : "78.4822",
+          "phoneNumber" : "9123456789",
+          "networkAccessIdentifier" : "WerCam_0004",
+          "ipv6address" : "2001:db8:85a3:8d3:1319:8a2e:370:7349",
+          "ipv4address" : 10,
+          "imsi" : "100000000000010",
+          "brandId" : 2,
+          "deviceCategory" : {
+            "deviceCategoryId" : 2,
+            "name" : "Wearable Camera"
+          },
+          "brand" : {
+            "id" : 2,
+            "brandName" : "Axon",
+            "model" : "Body 3",
+            "type" : "LTE-Enabled Body Worn Camera",
+            "categoryId" : 2,
+            "deviceCategory" : {
+              "deviceCategoryId" : 2,
+              "name" : "Wearable Camera"
+            }
+          },
+          "ipv4addressByIpv4address" : {
+            "id" : 10,
+            "publicAddress" : "117.35.5.108",
+            "publicPort" : "0"
+          }
+        },
+        "locationResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "lastLocationTime" : "2025-06-18T12:12:46.778442Z",
+            "area" : {
+              "areaType" : "CIRCLE",
+              "center" : {
+                "latitude" : 30.271445,
+                "longitude" : -97.736213
+              },
+              "radius" : 1000
+            }
+          }
+        },
+        "statusResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "connectivityStatus" : "CONNECTED_DATA"
+          }
+        },
+        "congestionResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : [ {
+            "timeIntervalStart" : "2025-06-17T11:09:52.950638",
+            "timeIntervalStop" : "2025-06-17T15:09:52.950638",
+            "congestionLevel" : "High",
+            "confidenceLevel" : 90
+          } ]
+        },
+        "address" : "Texas Association of Broadcasters Ann Arnold C..."
+      }, {
+        "device" : {
+          "deviceId" : 11,
+          "description" : "EMV Payment Wristband",
+          "categoryId" : 3,
+          "latitude" : "17.3724",
+          "longitude" : "78.4758",
+          "phoneNumber" : "9123456789",
+          "networkAccessIdentifier" : "RfidWrst_0001",
+          "ipv6address" : "2001:db8:85a3:8d3:1319:8a2e:370:7350",
+          "ipv4address" : 11,
+          "imsi" : "100000000000011",
+          "brandId" : 3,
+          "deviceCategory" : {
+            "deviceCategoryId" : 3,
+            "name" : "RFID Wristband"
+          },
+          "brand" : {
+            "id" : 3,
+            "brandName" : "JYL-Tech",
+            "model" : "Wearble EMV PAyment Wristband",
+            "type" : "Sim-size RFID/EMV Payment Wristband ",
+            "categoryId" : 3,
+            "deviceCategory" : {
+              "deviceCategoryId" : 3,
+              "name" : "RFID Wristband"
+            }
+          },
+          "ipv4addressByIpv4address" : {
+            "id" : 11,
+            "publicAddress" : "117.35.6.105",
+            "publicPort" : "0"
+          }
+        },
+        "locationResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "lastLocationTime" : "2025-06-18T12:12:46.778442Z",
+            "area" : {
+              "areaType" : "CIRCLE",
+              "center" : {
+                "latitude" : 30.262355,
+                "longitude" : -97.739442
+              },
+              "radius" : 1000
+            }
+          }
+        },
+        "statusResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "connectivityStatus" : "CONNECTED_DATA"
+          }
+        },
+        "congestionResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : [ {
+            "timeIntervalStart" : "2025-06-17T11:09:52.950638",
+            "timeIntervalStop" : "2025-06-17T15:09:52.950638",
+            "congestionLevel" : "Low",
+            "confidenceLevel" : 30
+          } ]
+        },
+        "address" : "Austin Convention Center, 500, East Cesar Chav..."
+      }, {
+        "device" : {
+          "deviceId" : 12,
+          "description" : "EMV Payment Wristband",
+          "categoryId" : 3,
+          "latitude" : "17.0478",
+          "longitude" : "80.0982",
+          "phoneNumber" : "9123456789",
+          "networkAccessIdentifier" : "RfidWrst_0002",
+          "ipv6address" : "2001:db8:85a3:8d3:1319:8a2e:370:7351",
+          "ipv4address" : 12,
+          "imsi" : "100000000000012",
+          "brandId" : 3,
+          "deviceCategory" : {
+            "deviceCategoryId" : 3,
+            "name" : "RFID Wristband"
+          },
+          "brand" : {
+            "id" : 3,
+            "brandName" : "JYL-Tech",
+            "model" : "Wearble EMV PAyment Wristband",
+            "type" : "Sim-size RFID/EMV Payment Wristband ",
+            "categoryId" : 3,
+            "deviceCategory" : {
+              "deviceCategoryId" : 3,
+              "name" : "RFID Wristband"
+            }
+          },
+          "ipv4addressByIpv4address" : {
+            "id" : 12,
+            "publicAddress" : "117.35.6.106",
+            "publicPort" : "0"
+          }
+        },
+        "locationResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "lastLocationTime" : "2025-06-18T12:12:46.778442Z",
+            "area" : {
+              "areaType" : "CIRCLE",
+              "center" : {
+                "latitude" : 30.264172,
+                "longitude" : -97.747277
+              },
+              "radius" : 1000
+            }
+          }
+        },
+        "statusResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "connectivityStatus" : "NOT_CONNECTED_DATA"
+          }
+        },
+        "congestionResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : [ {
+            "timeIntervalStart" : "2025-06-17T11:09:52.950638",
+            "timeIntervalStop" : "2025-06-17T15:09:52.950638",
+            "congestionLevel" : "Medium",
+            "confidenceLevel" : 60
+          } ]
+        },
+        "address" : "300, West Cesar Chavez Street, Warehouse Distr..."
+      }, {
+        "device" : {
+          "deviceId" : 13,
+          "description" : "EMV Payment Wristband",
+          "categoryId" : 3,
+          "latitude" : "17.3679",
+          "longitude" : "78.4754",
+          "phoneNumber" : "9123456789",
+          "networkAccessIdentifier" : "RfidWrst_0003",
+          "ipv6address" : "2002:db8:85a3:8d3:1319:8a2e:370:7352",
+          "ipv4address" : 13,
+          "imsi" : "100000000000013",
+          "brandId" : 3,
+          "deviceCategory" : {
+            "deviceCategoryId" : 3,
+            "name" : "RFID Wristband"
+          },
+          "brand" : {
+            "id" : 3,
+            "brandName" : "JYL-Tech",
+            "model" : "Wearble EMV PAyment Wristband",
+            "type" : "Sim-size RFID/EMV Payment Wristband ",
+            "categoryId" : 3,
+            "deviceCategory" : {
+              "deviceCategoryId" : 3,
+              "name" : "RFID Wristband"
+            }
+          },
+          "ipv4addressByIpv4address" : {
+            "id" : 13,
+            "publicAddress" : "117.35.6.107",
+            "publicPort" : "0"
+          }
+        },
+        "locationResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "lastLocationTime" : "2025-06-18T12:12:46.778442Z",
+            "area" : {
+              "areaType" : "CIRCLE",
+              "center" : {
+                "latitude" : 30.273703,
+                "longitude" : -97.747334
+              },
+              "radius" : 1000
+            }
+          }
+        },
+        "statusResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "connectivityStatus" : "CONNECTED_DATA"
+          }
+        },
+        "congestionResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : [ {
+            "timeIntervalStart" : "2025-06-17T11:09:52.950638",
+            "timeIntervalStop" : "2025-06-17T15:09:52.950638",
+            "congestionLevel" : "High",
+            "confidenceLevel" : 80
+          } ]
+        },
+        "address" : "600, West 10th Street, West Sixth, Austin, Tra..."
+      }, {
+        "device" : {
+          "deviceId" : 14,
+          "description" : "Personal Device Assistant",
+          "categoryId" : 4,
+          "latitude" : "17.344",
+          "longitude" : "78.5041",
+          "phoneNumber" : "9123456789",
+          "networkAccessIdentifier" : "MobMntn_0001",
+          "ipv6address" : "2002:db8:85a3:8d3:1319:8a2e:370:7353",
+          "ipv4address" : 14,
+          "imsi" : "100000000000014",
+          "brandId" : 5,
+          "deviceCategory" : {
+            "deviceCategoryId" : 4,
+            "name" : "Mobile Maintainance Tablets"
+          },
+          "brand" : {
+            "id" : 5,
+            "brandName" : "Panasonic",
+            "model" : "Toughpad FZ-G1",
+            "type" : "Rigged 10'' windows tablet with Embedded 4G LTE (nano sim-slot)",
+            "categoryId" : 4,
+            "deviceCategory" : {
+              "deviceCategoryId" : 4,
+              "name" : "Mobile Maintainance Tablets"
+            }
+          },
+          "ipv4addressByIpv4address" : {
+            "id" : 14,
+            "publicAddress" : "117.35.7.105",
+            "publicPort" : "0"
+          }
+        },
+        "locationResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "lastLocationTime" : "2025-06-18T12:12:46.778442Z",
+            "area" : {
+              "areaType" : "CIRCLE",
+              "center" : {
+                "latitude" : 30.265208,
+                "longitude" : -97.733663
+              },
+              "radius" : 1000
+            }
+          }
+        },
+        "statusResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "connectivityStatus" : "CONNECTED_DATA"
+          }
+        },
+        "congestionResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : [ {
+            "timeIntervalStart" : "2025-06-17T11:09:52.950638",
+            "timeIntervalStop" : "2025-06-17T15:09:52.950638",
+            "congestionLevel" : "Low",
+            "confidenceLevel" : 40
+          } ]
+        },
+        "address" : "510, Brushy Street, East Cesar Chavez, Austin,..."
+      }, {
+        "device" : {
+          "deviceId" : 15,
+          "description" : "Personal Device Assistant",
+          "categoryId" : 4,
+          "latitude" : "17.355",
+          "longitude" : "78.5304",
+          "phoneNumber" : "9123456789",
+          "networkAccessIdentifier" : "MobMntn_0002",
+          "ipv6address" : "2002:db8:85a3:8d3:1319:8a2e:370:7354",
+          "ipv4address" : 15,
+          "imsi" : "100000000000015",
+          "brandId" : 5,
+          "deviceCategory" : {
+            "deviceCategoryId" : 4,
+            "name" : "Mobile Maintainance Tablets"
+          },
+          "brand" : {
+            "id" : 5,
+            "brandName" : "Panasonic",
+            "model" : "Toughpad FZ-G1",
+            "type" : "Rigged 10'' windows tablet with Embedded 4G LTE (nano sim-slot)",
+            "categoryId" : 4,
+            "deviceCategory" : {
+              "deviceCategoryId" : 4,
+              "name" : "Mobile Maintainance Tablets"
+            }
+          },
+          "ipv4addressByIpv4address" : {
+            "id" : 15,
+            "publicAddress" : "117.35.7.106",
+            "publicPort" : "0"
+          }
+        },
+        "locationResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "lastLocationTime" : "2025-06-18T12:12:46.778442Z",
+            "area" : {
+              "areaType" : "CIRCLE",
+              "center" : {
+                "latitude" : 30.274265,
+                "longitude" : -97.738886
+              },
+              "radius" : 1000
+            }
+          }
+        },
+        "statusResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "connectivityStatus" : "NOT_CONNECTED_DATA"
+          }
+        },
+        "congestionResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : [ {
+            "timeIntervalStart" : "2025-06-17T11:09:52.950638",
+            "timeIntervalStop" : "2025-06-17T15:09:52.950638",
+            "congestionLevel" : "High",
+            "confidenceLevel" : 80
+          } ]
+        },
+        "address" : "Brazos Street, Medical District, Austin, Travi..."
+      }, {
+        "device" : {
+          "deviceId" : 16,
+          "description" : "Survillence Camera",
+          "categoryId" : 5,
+          "latitude" : "17.385",
+          "longitude" : "78.4867",
+          "phoneNumber" : "9123456789",
+          "networkAccessIdentifier" : "LivStr_0001",
+          "ipv6address" : "2003:db8:85a3:8d3:1319:8a2e:370:7357",
+          "ipv4address" : 16,
+          "imsi" : "100000000000018",
+          "brandId" : 6,
+          "deviceCategory" : {
+            "deviceCategoryId" : 5,
+            "name" : "Live Streaming Cameras"
+          },
+          "brand" : {
+            "id" : 6,
+            "brandName" : "SEHMUA",
+            "model" : "3rd Gen 4G LTE Celluar Trail Camera",
+            "type" : "Solar-powred 2 K HD Live-Streaming Enterainment/Surveillance with Built-in sim. ",
+            "categoryId" : 5,
+            "deviceCategory" : {
+              "deviceCategoryId" : 5,
+              "name" : "Live Streaming Cameras"
+            }
+          },
+          "ipv4addressByIpv4address" : {
+            "id" : 16,
+            "publicAddress" : "117.35.8.105",
+            "publicPort" : "0"
+          }
+        },
+        "locationResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "lastLocationTime" : "2025-06-18T12:12:46.778442Z",
+            "area" : {
+              "areaType" : "CIRCLE",
+              "center" : {
+                "latitude" : 30.25932,
+                "longitude" : -97.738222
+              },
+              "radius" : 1000
+            }
+          }
+        },
+        "statusResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "connectivityStatus" : "CONNECTED_DATA"
+          }
+        },
+        "congestionResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : [ {
+            "timeIntervalStart" : "2025-06-17T11:09:52.950638",
+            "timeIntervalStop" : "2025-06-17T15:09:52.950638",
+            "congestionLevel" : "Low",
+            "confidenceLevel" : 40
+          } ]
+        },
+        "address" : "Icenhauer's, 83, Rainey Street, Rainey Street ..."
+      }, {
+        "device" : {
+          "deviceId" : 17,
+          "description" : "Survillence Camera",
+          "categoryId" : 5,
+          "latitude" : "17.3759",
+          "longitude" : "78.4347",
+          "phoneNumber" : "9123456789",
+          "networkAccessIdentifier" : "LivStr_0002",
+          "ipv6address" : "2003:db8:85a3:8d3:1319:8a2e:370:7358",
+          "ipv4address" : 17,
+          "imsi" : "100000000000019",
+          "brandId" : 6,
+          "deviceCategory" : {
+            "deviceCategoryId" : 5,
+            "name" : "Live Streaming Cameras"
+          },
+          "brand" : {
+            "id" : 6,
+            "brandName" : "SEHMUA",
+            "model" : "3rd Gen 4G LTE Celluar Trail Camera",
+            "type" : "Solar-powred 2 K HD Live-Streaming Enterainment/Surveillance with Built-in sim. ",
+            "categoryId" : 5,
+            "deviceCategory" : {
+              "deviceCategoryId" : 5,
+              "name" : "Live Streaming Cameras"
+            }
+          },
+          "ipv4addressByIpv4address" : {
+            "id" : 17,
+            "publicAddress" : "117.35.8.106",
+            "publicPort" : "0"
+          }
+        },
+        "locationResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "lastLocationTime" : "2025-06-18T12:12:46.778442Z",
+            "area" : {
+              "areaType" : "CIRCLE",
+              "center" : {
+                "latitude" : 30.271002,
+                "longitude" : -97.734807
+              },
+              "radius" : 1000
+            }
+          }
+        },
+        "statusResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : {
+            "connectivityStatus" : "NOT_CONNECTED_DATA"
+          }
+        },
+        "congestionResponse" : {
+          "status" : "success",
+          "message" : "200",
+          "data" : [ {
+            "timeIntervalStart" : "2025-06-17T11:09:52.950638",
+            "timeIntervalStop" : "2025-06-17T15:09:52.950638",
+            "congestionLevel" : "Medium",
+            "confidenceLevel" : 60
+          } ]
+        },
+        "address" : "622, East 11th Street, Medical District, Austi..."
+      } ],
+      "categoryCount" : {
+        "Mobile Maintainance Tablets" : "2",
+        "Live Streaming Cameras" : "2",
+        "Vehicle Tracking" : "6",
+        "RFID Wristband" : "3",
+        "Wearable Camera" : "4"
+      },
+      "connectedCount" : {
+        "Mobile Maintainance Tablets" : {
+          "connectedCount" : 1,
+          "totalDevice" : 2,
+          "categoryName" : "Mobile Maintainance Tablets",
+          "categoryId" : 4
+        },
+        "Live Streaming Cameras" : {
+          "connectedCount" : 1,
+          "totalDevice" : 2,
+          "categoryName" : "Live Streaming Cameras",
+          "categoryId" : 5
+        },
+        "Vehicle Tracking" : {
+          "connectedCount" : 3,
+          "totalDevice" : 6,
+          "categoryName" : "Vehicle Tracking",
+          "categoryId" : 1
+        },
+        "RFID Wristband" : {
+          "connectedCount" : 2,
+          "totalDevice" : 3,
+          "categoryName" : "RFID Wristband",
+          "categoryId" : 3
+        },
+        "Wearable Camera" : {
+          "connectedCount" : 3,
+          "totalDevice" : 4,
+          "categoryName" : "Wearable Camera",
+          "categoryId" : 2
+        }
+      },
+      "totalCategoryConnectedDevices" : [ {
+        "connectedCount" : 1,
+        "totalDevice" : 2,
+        "categoryName" : "Mobile Maintainance Tablets",
+        "categoryId" : 4
+      }, {
+        "connectedCount" : 1,
+        "totalDevice" : 2,
+        "categoryName" : "Live Streaming Cameras",
+        "categoryId" : 5
+      }, {
+        "connectedCount" : 3,
+        "totalDevice" : 6,
+        "categoryName" : "Vehicle Tracking",
+        "categoryId" : 1
+      }, {
+        "connectedCount" : 2,
+        "totalDevice" : 3,
+        "categoryName" : "RFID Wristband",
+        "categoryId" : 3
+      }, {
+        "connectedCount" : 3,
+        "totalDevice" : 4,
+        "categoryName" : "Wearable Camera",
+        "categoryId" : 2
+      } ],
+      "totalDevice" : "17",
+      "totalConnectedDevices" : "0"
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvSelectedDeviceDetails" : {
+    "_id" : "wm-stvSelectedDeviceDetails-wm.Variable-1770968171909",
+    "name" : "stvSelectedDeviceDetails",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "address" : "",
+      "brandName" : "",
+      "categoryId" : 0,
+      "congestionLevel" : "",
+      "connectivityStatus" : "",
+      "description" : "",
+      "deviceId" : 0,
+      "latitude" : 0,
+      "longitude" : 0,
+      "model" : "",
+      "name" : "",
+      "radius" : 0,
+      "type" : "",
+      "networkAccessIdentifier" : ""
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvTabBarMenu" : {
+    "_id" : "wm-stvTabBarMenu-wm.Variable-1770973991908",
+    "name" : "stvTabBarMenu",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "icon" : "wi wi-home",
+      "Action" : "#/DashBoard",
+      "Label" : "Dashboard"
+    }, {
+      "icon" : "wi wi-map",
+      "Action" : "#/Maps",
+      "Label" : "Map"
+    }, {
+      "icon" : "wi wi-phone-iphone",
+      "Action" : "#/Devices",
+      "Label" : "Devices"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "supportedLocale" : {
+    "_id" : "wm-wm.Variable1402640443182",
+    "name" : "supportedLocale",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataSet" : {
+      "en" : "English"
+    },
+    "type" : "string",
+    "isList" : false,
+    "saveInPhonegap" : false
+  }
+}

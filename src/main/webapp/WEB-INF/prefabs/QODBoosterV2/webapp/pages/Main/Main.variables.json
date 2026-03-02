@@ -1,0 +1,335 @@
+{
+  "stvDurationHours" : {
+    "_id" : "wm-stvDurationHours-wm.Variable-1744868553453",
+    "name" : "stvDurationHours",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "displayName" : "0 hour",
+      "value" : "0"
+    }, {
+      "displayName" : "1 hour",
+      "value" : "60"
+    }, {
+      "displayName" : "2 hours",
+      "value" : "120"
+    }, {
+      "displayName" : "3 hours",
+      "value" : "180"
+    }, {
+      "displayName" : "4 hours",
+      "value" : "240"
+    }, {
+      "displayName" : "5 hours",
+      "value" : "300"
+    }, {
+      "displayName" : "6 hours",
+      "value" : "360"
+    }, {
+      "displayName" : "7 hours",
+      "value" : "420"
+    }, {
+      "displayName" : "8 hours",
+      "value" : "480"
+    }, {
+      "displayName" : "9 hours",
+      "value" : "540"
+    }, {
+      "displayName" : "10 hours",
+      "value" : "600"
+    }, {
+      "displayName" : "11 hours",
+      "value" : "660"
+    }, {
+      "displayName" : "12 hours",
+      "value" : "720"
+    }, {
+      "displayName" : "13 hours",
+      "value" : "780"
+    }, {
+      "displayName" : "14 hours",
+      "value" : "840"
+    }, {
+      "displayName" : "15 hours",
+      "value" : "900"
+    }, {
+      "displayName" : "16 hours",
+      "value" : "960"
+    }, {
+      "displayName" : "17 hours",
+      "value" : "1020"
+    }, {
+      "displayName" : "18 hours",
+      "value" : "1080"
+    }, {
+      "displayName" : "19 hours",
+      "value" : "1140"
+    }, {
+      "displayName" : "20 hours",
+      "value" : "1200"
+    }, {
+      "displayName" : "21 hours",
+      "value" : "1260"
+    }, {
+      "displayName" : "22 hours",
+      "value" : "1320"
+    }, {
+      "displayName" : "23 hours",
+      "value" : "1380"
+    }, {
+      "displayName" : "24 hours",
+      "value" : "1440"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvDuratonMinutes" : {
+    "_id" : "wm-stvDuratonMinutes-wm.Variable-1744868518189",
+    "name" : "stvDuratonMinutes",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "displayName" : "0 minutes",
+      "values" : "0"
+    }, {
+      "displayName" : "10 minutes",
+      "values" : "10"
+    }, {
+      "displayName" : "20 minutes",
+      "values" : "20"
+    }, {
+      "displayName" : "30 minutes",
+      "values" : "30"
+    }, {
+      "displayName" : "40 minutes",
+      "values" : "40"
+    }, {
+      "displayName" : "50 minutes",
+      "values" : "50"
+    }, {
+      "displayName" : "60 minutes",
+      "values" : "60"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvQodSizes" : {
+    "_id" : "wm-stvQodSizes-wm.Variable-1744883832646",
+    "name" : "stvQodSizes",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "displayName" : "small",
+      "value" : "s",
+      "range" : "2-10mbps",
+      "slidervalue" : "1"
+    }, {
+      "displayName" : "medium",
+      "value" : "m",
+      "range" : "10-50mbps",
+      "slidervalue" : "2"
+    }, {
+      "displayName" : "large",
+      "value" : "l",
+      "range" : "50-150mbps",
+      "slidervalue" : "3"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvSpeedBosstOPtion" : {
+    "_id" : "wm-stvSpeedBosstOPtion-wm.Variable-1744284067037",
+    "name" : "stvSpeedBosstOPtion",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "size" : "small",
+      "range" : "2-10 mbps"
+    }, {
+      "size" : "medium",
+      "range" : "10-50 mbps"
+    }, {
+      "size" : "large",
+      "range" : "10-150 mbps"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvTimeValues" : {
+    "_id" : "wm-stvTimeValues-wm.Variable-1744867954798",
+    "name" : "stvTimeValues",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "displayName" : "30 minutes",
+      "Value" : "30"
+    }, {
+      "displayName" : "1 hour",
+      "Value" : "60"
+    }, {
+      "displayName" : "2 hours",
+      "Value" : "120"
+    }, {
+      "displayName" : "Custom",
+      "Value" : "0"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "successAction1" : {
+    "_id" : "wm-successAction1-wm.NotificationVariable-1746504520754",
+    "name" : "successAction1",
+    "owner" : "Page",
+    "category" : "wm.NotificationVariable",
+    "dataBinding" : [ {
+      "target" : "content",
+      "value" : "inline",
+      "type" : "string"
+    }, {
+      "target" : "text",
+      "value" : "Boost QOD Requested successfully",
+      "type" : "string"
+    }, {
+      "target" : "duration",
+      "value" : "3000",
+      "type" : "number"
+    }, {
+      "target" : "class",
+      "value" : "Success",
+      "type" : "string"
+    }, {
+      "target" : "toasterPosition",
+      "value" : "bottom center",
+      "type" : "string"
+    } ],
+    "operation" : "toast"
+  },
+  "supportedLocale" : {
+    "_id" : "wm-wm.Variable1402640443182",
+    "name" : "supportedLocale",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataSet" : {
+      "en" : "English"
+    },
+    "type" : "string",
+    "isList" : false,
+    "saveInPhonegap" : false
+  },
+  "wsCreateQODVariable" : {
+    "_id" : "wm-wsCreateQODVariable-wm.ServiceVariable-1744872041217",
+    "name" : "wsCreateQODVariable",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "X-RapidAPI-Host",
+      "value" : [ "quality-of-service-on-demand.nokia.rapidapi.com" ],
+      "type" : "string"
+    }, {
+      "target" : "Content-Type",
+      "value" : [ "application/json" ],
+      "type" : "string"
+    }, {
+      "target" : "X-RapidAPI-Key",
+      "value" : [ "bd84b964f1msh0c3b3fb3e781d61p1c78c2jsnb366b5862354" ],
+      "type" : "string"
+    }, {
+      "isList" : false,
+      "target" : "RequestBody",
+      "value" : "\n{\n\n    \"qosProfile\": \"QOS_U2D2\",\n\n    \"device\": {\n\n        \"phoneNumber\": \"+36718978057\",\n\n        \"ipv4Address\": {\n\n            \"publicAddress\": \"117.35.4.105\",\n\n            \"publicPort\": 0\n\n        }\n\n    },\n\n    \"applicationServer\": {\n\n        \"ipv4Address\": \"117.35.4.105\"\n\n    },\n\n    \"duration\": \"60\"\n\n}",
+      "type" : "CreateQOD.RootRequest"
+    }, {
+      "target" : "RequestBody.device.phoneNumber",
+      "value" : "bind:\"+\"+phonenumber"
+    }, {
+      "target" : "RequestBody.device.ipv4Address.publicAddress",
+      "value" : "bind:deviceipv4address"
+    }, {
+      "target" : "RequestBody.applicationServer.ipv4Address",
+      "value" : "bind:deviceipv4address"
+    }, {
+      "target" : "RequestBody.device.ipv4Address.publicPort",
+      "value" : "bind:0"
+    } ],
+    "type" : "CreateQOD.RootResponse",
+    "service" : "CreateQOD",
+    "operation" : "invoke",
+    "operationId" : "CreateQOD_invoke",
+    "operationType" : "post",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "wsCreateQODVariableonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "wsCreateQODVariableonSuccess(variable, data, options)",
+    "onError" : "wsCreateQODVariableonError(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "CreateQOD"
+  },
+  "wsPostQOD" : {
+    "_id" : "wm-wsPostQOD-wm.ServiceVariable-1744984345389",
+    "name" : "wsPostQOD",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "isList" : false,
+      "target" : "RequestBody",
+      "value" : "{\n          \"qosProfile\": \"test\",\n          \"device\": {\n            \"phoneNumber\": \"test\",\n            \"networkAccessIdentifier\": \"test\",\n            \"ipv4Address\": {\n              \"publicAddress\": \" IP\",\n              \"publicPort\": 0\n            }\n          },\n          \"applicationServer\": {\n            \"ipv4Address\": \"IP\"\n          },\n          \"duration\": \"60\"\n        }\n      ",
+      "type" : "PostQOD.RootRequest"
+    }, {
+      "target" : "RequestBody.applicationServer.ipv4Address",
+      "value" : "bind:deviceipv4address",
+      "type" : "java.lang.String"
+    }, {
+      "target" : "RequestBody.device.ipv4Address.publicAddress",
+      "value" : "bind:deviceipv4address",
+      "type" : "java.lang.String"
+    }, {
+      "target" : "RequestBody.device.phoneNumber",
+      "value" : "bind:\"+\"+phonenumber",
+      "type" : "java.lang.String"
+    }, {
+      "target" : "RequestBody.device.networkAccessIdentifier",
+      "value" : "bind:networkaccessidentifier",
+      "type" : "java.lang.String"
+    } ],
+    "type" : "PostQOD.RootResponse",
+    "service" : "PostQOD",
+    "operation" : "invoke",
+    "operationId" : "PostQOD_invoke",
+    "operationType" : "post",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "wsPostQODonBeforeUpdate(variable, inputData, options)",
+    "onResult" : "wsPostQODonResult(variable, data, options)",
+    "onSuccess" : "wsPostQODonSuccess(variable, data, options)",
+    "onError" : "wsPostQODonError(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "PostQOD"
+  }
+}

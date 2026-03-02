@@ -1,0 +1,85 @@
+{
+  "CreateQOD_invoke" : {
+    "id" : "CreateQOD_invoke",
+    "crudOperationId" : null,
+    "service" : "restService",
+    "controller" : "CreateQOD",
+    "operationType" : null,
+    "type" : "CreateQOD.RootResponse",
+    "wmServiceOperationInfo" : {
+      "name" : "invoke",
+      "methodType" : "post",
+      "relativePath" : "/CreateQOD/",
+      "directPath" : "${rest.CreateQOD.scheme}://${rest.CreateQOD.host}${rest.CreateQOD.basepath}",
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "X-RapidAPI-Host",
+        "parameterType" : "header",
+        "required" : false,
+        "type" : "java.lang.String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "Content-Type",
+        "parameterType" : "header",
+        "required" : false,
+        "type" : "java.lang.String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "X-RapidAPI-Key",
+        "parameterType" : "header",
+        "required" : false,
+        "type" : "java.lang.String",
+        "readOnly" : false,
+        "contentType" : null
+      }, {
+        "name" : "RequestBody",
+        "parameterType" : "body",
+        "required" : false,
+        "type" : "java.lang.Object",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : {
+        "CreateQOD.RootRequest" : [ {
+          "name" : "device",
+          "parameterType" : null,
+          "required" : true,
+          "type" : "CreateQOD.Request.device",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "duration",
+          "parameterType" : null,
+          "required" : true,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "applicationServer",
+          "parameterType" : null,
+          "required" : true,
+          "type" : "CreateQOD.Request.applicationServer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "qosProfile",
+          "parameterType" : null,
+          "required" : true,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        } ]
+      },
+      "produces" : [ "application/json" ],
+      "consumes" : [ "application/json" ],
+      "proxySettings" : {
+        "web" : false,
+        "mobile" : false,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  }
+}

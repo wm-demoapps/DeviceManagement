@@ -1,0 +1,612 @@
+{
+  "basePath" : "${rest.getDeviceAggregator.basepath}",
+  "paths" : {
+    "/deviceAggregator/deviceAggregator" : {
+      "post" : {
+        "x-WM-METHOD_NAME" : "invoke",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY",
+        "produces" : [ "application/json" ],
+        "operationId" : "getDeviceAggregator_invoke",
+        "responses" : {
+          "200" : {
+            "schema" : {
+              "$ref" : "#/definitions/RootResponse"
+            },
+            "description" : "Success"
+          }
+        },
+        "parameters" : [ {
+          "schema" : {
+            "$ref" : "#/definitions/RootRequest"
+          },
+          "in" : "body",
+          "name" : "RequestBody",
+          "description" : "RequestBody",
+          "x-WM-FULLY_QUALIFIED_TYPE" : "java.lang.Object",
+          "required" : false
+        } ],
+        "tags" : [ "getDeviceAggregator" ],
+        "consumes" : [ "application/json" ]
+      },
+      "x-WM-BASE_PATH" : "/deviceAggregator/deviceAggregator",
+      "x-WM-TAG" : "getDeviceAggregator",
+      "x-WM-RELATIVE_PATH" : "",
+      "x-WM-COMPLETE_PATH" : "${rest.getDeviceAggregator.scheme}://${rest.getDeviceAggregator.host}${rest.getDeviceAggregator.basepath}/deviceAggregator/deviceAggregator"
+    }
+  },
+  "host" : "${rest.getDeviceAggregator.host}",
+  "schemes" : [ "${rest.getDeviceAggregator.scheme}" ],
+  "definitions" : {
+    "Response.confidenceLevel" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Response.confidenceLevel",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ]
+    },
+    "Response.data" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Response.data",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "categoryCount", "connectedCount", "deviceResponseList", "totalCategoryConnectedDevices", "totalConnectedDevices", "totalDevice" ],
+      "properties" : {
+        "connectedCount" : {
+          "$ref" : "#/definitions/Response.connectedCount"
+        },
+        "totalDevice" : {
+          "type" : "string"
+        },
+        "totalConnectedDevices" : {
+          "type" : "string"
+        },
+        "deviceResponseList" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.deviceResponseListEntryItem"
+          }
+        },
+        "categoryCount" : {
+          "$ref" : "#/definitions/Response.categoryCount"
+        },
+        "totalCategoryConnectedDevices" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.totalCategoryConnectedDevicesEntryItem"
+          }
+        }
+      }
+    },
+    "Response.ipv4addressByIpv4address" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Response.ipv4addressByIpv4address",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "id", "publicAddress", "publicPort" ],
+      "properties" : {
+        "publicPort" : {
+          "type" : "string"
+        },
+        "publicAddress" : {
+          "type" : "string"
+        },
+        "id" : {
+          "format" : "int32",
+          "type" : "integer"
+        }
+      }
+    },
+    "Response.congestionResponse" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Response.congestionResponse",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "data", "message", "status" ],
+      "properties" : {
+        "data" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.dataEntryItem"
+          }
+        },
+        "message" : {
+          "type" : "string"
+        },
+        "status" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.locationResponse" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Response.locationResponse",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "data", "message", "status" ],
+      "properties" : {
+        "data" : {
+          "type" : "string"
+        },
+        "message" : {
+          "type" : "string"
+        },
+        "status" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Request.deviceListEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Request.deviceListEntryItem",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "brand", "brandId", "categoryId", "description", "deviceCategory", "deviceId", "imsi", "ipv4address", "ipv4addressByIpv4address", "ipv6address", "latitude", "longitude", "networkAccessIdentifier", "phoneNumber" ],
+      "properties" : {
+        "ipv4address" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "latitude" : {
+          "type" : "string"
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "networkAccessIdentifier" : {
+          "type" : "string"
+        },
+        "imsi" : {
+          "type" : "string"
+        },
+        "deviceId" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "ipv4addressByIpv4address" : {
+          "$ref" : "#/definitions/Request.ipv4addressByIpv4address"
+        },
+        "phoneNumber" : {
+          "type" : "string"
+        },
+        "deviceCategory" : {
+          "$ref" : "#/definitions/Request.deviceCategory"
+        },
+        "brandId" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "ipv6address" : {
+          "type" : "string"
+        },
+        "brand" : {
+          "$ref" : "#/definitions/Request.brand"
+        },
+        "categoryId" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "longitude" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.statusResponse" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Response.statusResponse",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "data", "message", "status" ],
+      "properties" : {
+        "data" : {
+          "type" : "string"
+        },
+        "message" : {
+          "type" : "string"
+        },
+        "status" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.Vehicle Tracking" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Response.Vehicle Tracking",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "categoryId", "categoryName", "connectedCount", "totalDevice" ],
+      "properties" : {
+        "connectedCount" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "totalDevice" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "categoryName" : {
+          "type" : "string"
+        },
+        "categoryId" : {
+          "format" : "int32",
+          "type" : "integer"
+        }
+      }
+    },
+    "Response.brand" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Response.brand",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "brandName", "categoryId", "deviceCategory", "id", "model", "type" ],
+      "properties" : {
+        "brandName" : {
+          "type" : "string"
+        },
+        "deviceCategory" : {
+          "$ref" : "#/definitions/Response.deviceCategory"
+        },
+        "model" : {
+          "type" : "string"
+        },
+        "id" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "type" : {
+          "type" : "string"
+        },
+        "categoryId" : {
+          "format" : "int32",
+          "type" : "integer"
+        }
+      }
+    },
+    "Response.Wearable Camera" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Response.Wearable Camera",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "categoryId", "categoryName", "connectedCount", "totalDevice" ],
+      "properties" : {
+        "connectedCount" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "totalDevice" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "categoryName" : {
+          "type" : "string"
+        },
+        "categoryId" : {
+          "format" : "int32",
+          "type" : "integer"
+        }
+      }
+    },
+    "Response.totalCategoryConnectedDevicesEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Response.totalCategoryConnectedDevicesEntryItem",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "categoryId", "categoryName", "connectedCount", "totalDevice" ],
+      "properties" : {
+        "connectedCount" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "totalDevice" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "categoryName" : {
+          "type" : "string"
+        },
+        "categoryId" : {
+          "format" : "int32",
+          "type" : "integer"
+        }
+      }
+    },
+    "Request.ipv4addressByIpv4address" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Request.ipv4addressByIpv4address",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "id", "publicAddress", "publicPort" ],
+      "properties" : {
+        "publicPort" : {
+          "type" : "string"
+        },
+        "publicAddress" : {
+          "type" : "string"
+        },
+        "id" : {
+          "format" : "int32",
+          "type" : "integer"
+        }
+      }
+    },
+    "Response.deviceResponseListEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Response.deviceResponseListEntryItem",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "address", "congestionResponse", "device", "locationResponse", "statusResponse" ],
+      "properties" : {
+        "locationResponse" : {
+          "$ref" : "#/definitions/Response.locationResponse"
+        },
+        "statusResponse" : {
+          "$ref" : "#/definitions/Response.statusResponse"
+        },
+        "address" : {
+          "type" : "string"
+        },
+        "congestionResponse" : {
+          "$ref" : "#/definitions/Response.congestionResponse"
+        },
+        "device" : {
+          "$ref" : "#/definitions/Response.device"
+        }
+      }
+    },
+    "RootResponse" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.RootResponse",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "data", "message", "status" ],
+      "properties" : {
+        "data" : {
+          "$ref" : "#/definitions/Response.data"
+        },
+        "message" : {
+          "type" : "string"
+        },
+        "status" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.dataEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Response.dataEntryItem",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "confidenceLevel", "congestionLevel", "timeIntervalStart", "timeIntervalStop" ],
+      "properties" : {
+        "confidenceLevel" : {
+          "$ref" : "#/definitions/Response.confidenceLevel"
+        },
+        "timeIntervalStop" : {
+          "type" : "string"
+        },
+        "congestionLevel" : {
+          "type" : "string"
+        },
+        "timeIntervalStart" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.categoryCount" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Response.categoryCount",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "Live Streaming Cameras", "Mobile Maintainance Tablets", "RFID Wristband", "Vehicle Tracking", "Wearable Camera" ],
+      "properties" : {
+        "Mobile Maintainance Tablets" : {
+          "type" : "string"
+        },
+        "Live Streaming Cameras" : {
+          "type" : "string"
+        },
+        "Vehicle Tracking" : {
+          "type" : "string"
+        },
+        "RFID Wristband" : {
+          "type" : "string"
+        },
+        "Wearable Camera" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.deviceCategory" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Response.deviceCategory",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "deviceCategoryId", "name" ],
+      "properties" : {
+        "deviceCategoryId" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "name" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Request.brand" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Request.brand",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "brandName", "categoryId", "deviceCategory", "id", "model", "type" ],
+      "properties" : {
+        "brandName" : {
+          "type" : "string"
+        },
+        "deviceCategory" : {
+          "$ref" : "#/definitions/Request.deviceCategory"
+        },
+        "model" : {
+          "type" : "string"
+        },
+        "id" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "type" : {
+          "type" : "string"
+        },
+        "categoryId" : {
+          "format" : "int32",
+          "type" : "integer"
+        }
+      }
+    },
+    "Response.device" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Response.device",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "brand", "brandId", "categoryId", "description", "deviceCategory", "deviceId", "imsi", "ipv4address", "ipv4addressByIpv4address", "ipv6address", "latitude", "longitude", "networkAccessIdentifier", "phoneNumber" ],
+      "properties" : {
+        "ipv4address" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "latitude" : {
+          "type" : "string"
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "networkAccessIdentifier" : {
+          "type" : "string"
+        },
+        "imsi" : {
+          "type" : "string"
+        },
+        "deviceId" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "ipv4addressByIpv4address" : {
+          "$ref" : "#/definitions/Response.ipv4addressByIpv4address"
+        },
+        "phoneNumber" : {
+          "type" : "string"
+        },
+        "deviceCategory" : {
+          "$ref" : "#/definitions/Response.deviceCategory"
+        },
+        "brandId" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "ipv6address" : {
+          "type" : "string"
+        },
+        "brand" : {
+          "$ref" : "#/definitions/Response.brand"
+        },
+        "categoryId" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "longitude" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.Mobile Maintainance Tablets" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Response.Mobile Maintainance Tablets",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "categoryId", "categoryName", "connectedCount", "totalDevice" ],
+      "properties" : {
+        "connectedCount" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "totalDevice" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "categoryName" : {
+          "type" : "string"
+        },
+        "categoryId" : {
+          "format" : "int32",
+          "type" : "integer"
+        }
+      }
+    },
+    "Response.connectedCount" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Response.connectedCount",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "Live Streaming Cameras", "Mobile Maintainance Tablets", "RFID Wristband", "Vehicle Tracking", "Wearable Camera" ],
+      "properties" : {
+        "Mobile Maintainance Tablets" : {
+          "$ref" : "#/definitions/Response.Mobile Maintainance Tablets"
+        },
+        "Live Streaming Cameras" : {
+          "$ref" : "#/definitions/Response.Live Streaming Cameras"
+        },
+        "Vehicle Tracking" : {
+          "$ref" : "#/definitions/Response.Vehicle Tracking"
+        },
+        "RFID Wristband" : {
+          "$ref" : "#/definitions/Response.RFID Wristband"
+        },
+        "Wearable Camera" : {
+          "$ref" : "#/definitions/Response.Wearable Camera"
+        }
+      }
+    },
+    "Request.deviceCategory" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Request.deviceCategory",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "deviceCategoryId", "name" ],
+      "properties" : {
+        "deviceCategoryId" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "name" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.Live Streaming Cameras" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Response.Live Streaming Cameras",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "categoryId", "categoryName", "connectedCount", "totalDevice" ],
+      "properties" : {
+        "connectedCount" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "totalDevice" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "categoryName" : {
+          "type" : "string"
+        },
+        "categoryId" : {
+          "format" : "int32",
+          "type" : "integer"
+        }
+      }
+    },
+    "RootRequest" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.RootRequest",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "deviceList" ],
+      "properties" : {
+        "deviceList" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Request.deviceListEntryItem"
+          }
+        }
+      }
+    },
+    "Response.RFID Wristband" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getDeviceAggregator.Response.RFID Wristband",
+      "x-WM-TAGS" : [ "getDeviceAggregator" ],
+      "required" : [ "categoryId", "categoryName", "connectedCount", "totalDevice" ],
+      "properties" : {
+        "connectedCount" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "totalDevice" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "categoryName" : {
+          "type" : "string"
+        },
+        "categoryId" : {
+          "format" : "int32",
+          "type" : "integer"
+        }
+      }
+    }
+  },
+  "swagger" : "2.0",
+  "info" : {
+    "x-WM-USE_PROXY_FOR_WEB" : true,
+    "x-WM-USE_PROXY_FOR_MOBILE" : true,
+    "x-WM-API_ID" : "dcdf50ac-2af6-4d13-89a7-49b33c1579a5",
+    "x-WM-SERVICE_ID" : "onwavemaker",
+    "version" : "2.0",
+    "x-WM-SERVICE_TYPE" : "RestService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "tags" : [ {
+    "name" : "getDeviceAggregator"
+  } ]
+}

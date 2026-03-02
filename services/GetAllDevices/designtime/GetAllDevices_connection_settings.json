@@ -1,0 +1,34 @@
+{
+  "endpointAddress" : "https://devicemanagementservice-develop.onwavemaker.com/services/DeviceManagement/Device",
+  "method" : "GET",
+  "headers" : { },
+  "redirectEnabled" : true,
+  "requestBody" : "",
+  "queryParams" : {
+    "size" : "20",
+    "page" : "1"
+  },
+  "authDetails" : null,
+  "contentType" : "application/json",
+  "multiParamInfoList" : [ ],
+  "urlBasePath" : "/services",
+  "sampleHttpResponseDetails" : {
+    "statusCode" : 200,
+    "headers" : {
+      "Date" : [ "Fri, 13 Feb 2026 08:47:54 GMT" ],
+      "Content-Type" : [ "application/json;charset=UTF-8" ],
+      "Transfer-Encoding" : [ "chunked" ],
+      "Connection" : [ "keep-alive" ],
+      "X-WM-Request-Track-Id" : [ "app.7PSZPM9S" ],
+      "Cache-Control" : [ "max-age=0" ],
+      "X-XSS-Protection" : [ "1" ],
+      "Content-Security-Policy" : [ "frame-ancestors 'self'" ],
+      "X-Content-Type-Options" : [ "nosniff" ],
+      "Vary" : [ "Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers" ],
+      "Server-Timing" : [ "server;dur=39" ],
+      "ETag" : [ "\"0ba35f84c6ce9f6e1478ddf275ac6faa9\"" ]
+    },
+    "responseBody" : "{\"content\":[{\"deviceId\":1,\"description\":\"Celluar 4G Asset Tracker\",\"categoryId\":1,\"latitude\":\"17.361259\",\"longitude\":\"78.473450\",\"phoneNumber\":\"9123456789\",\"networkAccessIdentifier\":\"VT_0001\",\"ipv6address\":\"2001:db8:85a3:8d3:1319:8a2e:370:7344\",\"ipv4address\":1,\"imsi\":\"100000000000001\",\"brandId\":1,\"deviceCategory\":{\"deviceCategoryId\":1,\"name\":\"Vehicle Tracking\"},\"brand\":{\"id\":1,\"brandName\":\"CalAmp\",\"model\":\"LMU-3030\",\"type\":\"Cellular 4G LTE Asset Tracler\",\"categoryId\":1,\"deviceCategory\":{\"deviceCategoryId\":1,\"name\":\"Vehicle Tracking\"}},\"ipv4addressByIpv4address\":{\"id\":1,\"publicAddress\":\"117.35.4.105\",\"publicPort\":\"0\"}}],\"last\":true,\"totalPages\":1,\"totalElements\":17,\"sort\":[],\"first\":true,\"size\":20,\"number\":0,\"numberOfElements\":17,\"empty\":false}",
+    "convertedResponse" : null
+  }
+}

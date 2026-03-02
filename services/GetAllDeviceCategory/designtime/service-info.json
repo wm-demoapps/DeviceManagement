@@ -1,0 +1,6 @@
+{
+  "id" : "GetAllDeviceCategory",
+  "type" : "RestService",
+  "title" : "GetAllDeviceCategory",
+  "mockEnabled" : false
+}

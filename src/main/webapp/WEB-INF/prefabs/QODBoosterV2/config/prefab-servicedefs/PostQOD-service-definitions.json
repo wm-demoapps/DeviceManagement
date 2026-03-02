@@ -1,0 +1,64 @@
+{
+  "PostQOD_invoke" : {
+    "id" : "PostQOD_invoke",
+    "crudOperationId" : null,
+    "service" : "wavemakeronline",
+    "controller" : "PostQOD",
+    "operationType" : null,
+    "type" : "PostQOD.RootResponse",
+    "wmServiceOperationInfo" : {
+      "name" : "invoke",
+      "methodType" : "post",
+      "relativePath" : "/PostQOD/sessions",
+      "directPath" : null,
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "RequestBody",
+        "parameterType" : "body",
+        "required" : false,
+        "type" : "java.lang.Object",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : {
+        "PostQOD.RootRequest" : [ {
+          "name" : "duration",
+          "parameterType" : null,
+          "required" : true,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "qosProfile",
+          "parameterType" : null,
+          "required" : true,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "device",
+          "parameterType" : null,
+          "required" : true,
+          "type" : "PostQOD.Request.device",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "applicationServer",
+          "parameterType" : null,
+          "required" : true,
+          "type" : "PostQOD.Request.applicationServer",
+          "readOnly" : false,
+          "contentType" : null
+        } ]
+      },
+      "produces" : [ "application/json" ],
+      "consumes" : [ "application/json" ],
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  }
+}

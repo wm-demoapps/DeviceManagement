@@ -1,0 +1,242 @@
+{
+  "container" : {
+    "appearances" : {
+      "device-card" : {
+        "mapping" : {
+          "border" : {
+            "style" : {
+              "value" : "{border.style.base.value}"
+            },
+            "width" : {
+              "top" : {
+                "value" : "{border.width.0.value}"
+              },
+              "bottom" : {
+                "value" : "{border.width.0.value}"
+              },
+              "left" : {
+                "value" : "{border.width.0.value}"
+              },
+              "right" : {
+                "value" : "{border.width.0.value}"
+              }
+            },
+            "color" : {
+              "value" : "transparent"
+            },
+            "radius" : {
+              "value" : "{radius.md.value}"
+            }
+          },
+          "background" : {
+            "color" : {
+              "value" : "{color.surface.@.value}"
+            }
+          },
+          "box-shadow" : {
+            "value" : "none"
+          },
+          "opacity" : {
+            "value" : "1"
+          },
+          "padding" : {
+            "top" : {
+              "value" : "{space.4.value}"
+            },
+            "bottom" : {
+              "value" : "{space.4.value}"
+            },
+            "left" : {
+              "value" : "{space.4.value}"
+            },
+            "right" : {
+              "value" : "{space.4.value}"
+            }
+          }
+        }
+      },
+      "device-header-row" : {
+        "mapping" : {
+          "border" : {
+            "style" : {
+              "value" : "{border.style.base.value}"
+            },
+            "width" : {
+              "top" : {
+                "value" : "{border.width.0.value}"
+              },
+              "bottom" : {
+                "value" : "{border.width.0.value}"
+              },
+              "left" : {
+                "value" : "{border.width.0.value}"
+              },
+              "right" : {
+                "value" : "{border.width.0.value}"
+              }
+            },
+            "color" : {
+              "value" : "transparent"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "background" : {
+            "color" : {
+              "value" : "transparent"
+            }
+          },
+          "box-shadow" : {
+            "value" : "none"
+          },
+          "opacity" : {
+            "value" : "1"
+          },
+          "padding" : {
+            "top" : {
+              "value" : "{space.0.value}"
+            },
+            "bottom" : {
+              "value" : "{space.2.value}"
+            },
+            "left" : {
+              "value" : "{space.0.value}"
+            },
+            "right" : {
+              "value" : "{space.0.value}"
+            }
+          }
+        }
+      },
+      "device-status-row" : {
+        "mapping" : {
+          "border" : {
+            "style" : {
+              "value" : "{border.style.base.value}"
+            },
+            "width" : {
+              "top" : {
+                "value" : "{border.width.0.value}"
+              },
+              "bottom" : {
+                "value" : "{border.width.0.value}"
+              },
+              "left" : {
+                "value" : "{border.width.0.value}"
+              },
+              "right" : {
+                "value" : "{border.width.0.value}"
+              }
+            },
+            "color" : {
+              "value" : "transparent"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "background" : {
+            "color" : {
+              "value" : "transparent"
+            }
+          },
+          "box-shadow" : {
+            "value" : "none"
+          },
+          "opacity" : {
+            "value" : "1"
+          },
+          "padding" : {
+            "top" : {
+              "value" : "{space.2.value}"
+            },
+            "bottom" : {
+              "value" : "{space.2.value}"
+            },
+            "left" : {
+              "value" : "{space.0.value}"
+            },
+            "right" : {
+              "value" : "{space.0.value}"
+            }
+          }
+        }
+      },
+      "device-footer-row" : {
+        "mapping" : {
+          "border" : {
+            "style" : {
+              "value" : "{border.style.base.value}"
+            },
+            "width" : {
+              "top" : {
+                "value" : "{border.width.0.value}"
+              },
+              "bottom" : {
+                "value" : "{border.width.0.value}"
+              },
+              "left" : {
+                "value" : "{border.width.0.value}"
+              },
+              "right" : {
+                "value" : "{border.width.0.value}"
+              }
+            },
+            "color" : {
+              "value" : "transparent"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "background" : {
+            "color" : {
+              "value" : "transparent"
+            }
+          },
+          "box-shadow" : {
+            "value" : "none"
+          },
+          "opacity" : {
+            "value" : "1"
+          },
+          "padding" : {
+            "top" : {
+              "value" : "{space.2.value}"
+            },
+            "bottom" : {
+              "value" : "{space.0.value}"
+            },
+            "left" : {
+              "value" : "{space.0.value}"
+            },
+            "right" : {
+              "value" : "{space.0.value}"
+            }
+          }
+        }
+      }
+    },
+    "meta" : {
+      "appearances" : {
+        "device-card" : {
+          "source" : "aira",
+          "description" : "Dark card container for individual device items with surface background, rounded corners and padding"
+        },
+        "device-header-row" : {
+          "source" : "aira",
+          "description" : "Row container for device header with location and vehicle type"
+        },
+        "device-status-row" : {
+          "source" : "aira",
+          "description" : "Row container for device status indicator and congestion level"
+        },
+        "device-footer-row" : {
+          "source" : "aira",
+          "description" : "Row container for device timestamp and arrow icon"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "basePath" : "${rest.getAlertsAllCategories.basepath}",
+  "paths" : {
+    "/DeviceManagement/Alerts" : {
+      "x-WM-BASE_PATH" : "/DeviceManagement/Alerts",
+      "x-WM-TAG" : "getAlertsAllCategories",
+      "x-WM-RELATIVE_PATH" : "",
+      "get" : {
+        "x-WM-METHOD_NAME" : "invoke",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY",
+        "produces" : [ "application/json" ],
+        "operationId" : "getAlertsAllCategories_invoke",
+        "responses" : {
+          "200" : {
+            "schema" : {
+              "$ref" : "#/definitions/RootResponse"
+            },
+            "description" : "Success"
+          }
+        },
+        "parameters" : [ {
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "in" : "query",
+          "name" : "size",
+          "format" : "string",
+          "description" : "size",
+          "type" : "string",
+          "required" : false,
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        }, {
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "in" : "query",
+          "name" : "page",
+          "format" : "string",
+          "description" : "page",
+          "type" : "string",
+          "required" : false,
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        } ],
+        "tags" : [ "getAlertsAllCategories" ],
+        "consumes" : [ "application/json" ]
+      },
+      "x-WM-COMPLETE_PATH" : "${rest.getAlertsAllCategories.scheme}://${rest.getAlertsAllCategories.host}${rest.getAlertsAllCategories.basepath}/DeviceManagement/Alerts"
+    }
+  },
+  "host" : "${rest.getAlertsAllCategories.host}",
+  "schemes" : [ "${rest.getAlertsAllCategories.scheme}" ],
+  "definitions" : {
+    "Response.contentEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getAlertsAllCategories.Response.contentEntryItem",
+      "x-WM-TAGS" : [ "getAlertsAllCategories" ],
+      "required" : [ "alertCategory", "alertCategoryId", "alertDescription", "createDate", "deviceId", "expiryDate", "id", "readDate" ],
+      "properties" : {
+        "expiryDate" : {
+          "type" : "string"
+        },
+        "readDate" : {
+          "type" : "string"
+        },
+        "id" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "deviceId" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "alertDescription" : {
+          "type" : "string"
+        },
+        "alertCategoryId" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "createDate" : {
+          "type" : "string"
+        },
+        "alertCategory" : {
+          "$ref" : "#/definitions/Response.alertCategory"
+        }
+      }
+    },
+    "java.lang.Object" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getAlertsAllCategories.java.lang.Object",
+      "x-WM-TAGS" : [ "getAlertsAllCategories" ]
+    },
+    "RootResponse" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getAlertsAllCategories.RootResponse",
+      "x-WM-TAGS" : [ "getAlertsAllCategories" ],
+      "required" : [ "content", "empty", "first", "last", "number", "numberOfElements", "size", "sort", "totalElements", "totalPages" ],
+      "properties" : {
+        "number" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "last" : {
+          "type" : "boolean"
+        },
+        "size" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "numberOfElements" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "totalPages" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "sort" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/java.lang.Object"
+          }
+        },
+        "content" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.contentEntryItem"
+          }
+        },
+        "first" : {
+          "type" : "boolean"
+        },
+        "totalElements" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "empty" : {
+          "type" : "boolean"
+        }
+      }
+    },
+    "Response.alertCategory" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getAlertsAllCategories.Response.alertCategory",
+      "x-WM-TAGS" : [ "getAlertsAllCategories" ],
+      "required" : [ "alertCategory", "id" ],
+      "properties" : {
+        "id" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "alertCategory" : {
+          "type" : "string"
+        }
+      }
+    }
+  },
+  "swagger" : "2.0",
+  "info" : {
+    "x-WM-USE_PROXY_FOR_WEB" : true,
+    "x-WM-USE_PROXY_FOR_MOBILE" : true,
+    "x-WM-API_ID" : "6855cd4d-e864-4ba0-8248-545bc72465ef",
+    "x-WM-SERVICE_ID" : "onwavemaker",
+    "version" : "2.0",
+    "x-WM-SERVICE_TYPE" : "RestService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "tags" : [ {
+    "name" : "getAlertsAllCategories"
+  } ]
+}

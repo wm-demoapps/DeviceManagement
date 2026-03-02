@@ -1,0 +1,218 @@
+<wm-prefab-container name="prefab_container1">
+    <wm-layoutgrid name="layoutgrid2">
+        <wm-gridrow name="gridrow9">
+            <wm-gridcolumn columnwidth="12" name="gridcolumn12">
+                <wm-container name="switchContainer" show="bind:!progressbarview">
+                    <wm-layoutgrid name="layoutgrid1">
+                        <wm-gridrow name="gridrow4_1">
+                            <wm-gridcolumn columnwidth="12" name="gridcolumn7_1">
+                                <wm-container name="container13" class="flex-row f-v-sb">
+                                    <wm-label class="h3 font-bold" type="p" name="Qod_Header_Label"
+                                        caption="bind:appLocale.QOD_Header"></wm-label>
+                                    <wm-button class="btn-transparent  btn-icon-p-0" caption="" type="button"
+                                        margin="unset" name="button8" on-tap="button8Tap($event, widget)"
+                                        iconclass="wm-sl-l sl-close"></wm-button>
+                                </wm-container>
+                                <wm-label class="device-name-label" type="p" name="device_name_label"
+                                    caption="bind:devicename"></wm-label>
+                            </wm-gridcolumn>
+                        </wm-gridrow>
+                        <wm-gridrow name="gridrow20_1">
+                            <wm-gridcolumn columnwidth="12" name="gridcolumn19">
+                                <wm-container name="sizeRefContainer">
+                                    <wm-label padding="unset" class="device-name-label" type="p" name="rangeRef_Label"
+                                        caption="bind:appLocale.size_dis_Label" show="bind:showlegend"></wm-label>
+                                    <wm-list listclass="list-group" itemclass="list-group-item" template="true"
+                                        template-name="Action List" itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list"
+                                        statehandler="URL" name="stvQodSizesList1"
+                                        dataset="bind:Variables.stvQodSizes.dataSet" navigation="None" show="false">
+                                        <wm-listtemplate layout="inline" name="listtemplate1">
+                                            <wm-container class="media-body" padding="unset unset unset 1.25em"
+                                                name="container17">
+                                                <wm-label name="Name" class="p media-heading"
+                                                    caption="bind:Widgets.stvQodSizesList1.currentItem.displayName+&quot; - &quot;+Widgets.stvQodSizesList1.currentItem.range"
+                                                    fontsize="1.143" fontunit="em"></wm-label>
+                                            </wm-container>
+                                        </wm-listtemplate>
+                                    </wm-list>
+                                </wm-container>
+                            </wm-gridcolumn>
+                        </wm-gridrow>
+                        <wm-gridrow name="gridrow5">
+                            <wm-gridcolumn columnwidth="12" name="gridcolumn9" class="col-xs-12">
+                                <wm-container name="uplinkContainer" show="bind:showuplink">
+                                    <wm-label class="p f-xs font-semibold" type="p" name="QOD_UPLINK_HEADER_LABEL"
+                                        caption="bind:appLocale.QOD_Uplink_Header_Label"></wm-label>
+                                    <wm-composite name="composite4" class="col-md-12" width="100%">
+                                        <wm-container name="container6" width="100%">
+                                            <wm-switch datavalue="bind:defaultuplinkspeed" name="qod_uplink_switch"
+                                                dataset="bind:Variables.stvQodSizes.dataSet" datafield="value"
+                                                displayfield="displayName" class="switch-secondary"></wm-switch>
+                                        </wm-container>
+                                    </wm-composite>
+                                </wm-container>
+                            </wm-gridcolumn>
+                        </wm-gridrow>
+                        <wm-gridrow name="gridrow7">
+                            <wm-gridcolumn columnwidth="12" name="gridcolumn10" class="col-xs-12">
+                                <wm-container name="downlinkContainer" show="bind:showdownlink">
+                                    <wm-label padding="unset" class="p f-xs font-semibold" type="p"
+                                        name="QOD_DOWNLINK_HEADER_LINK"
+                                        caption="bind:appLocale.QOD_DOWNLINK_HEADER_LABEL"></wm-label>
+                                    <wm-composite name="composite5" class="col-md-12" width="100%">
+                                        <wm-container name="container8" width="100%">
+                                            <wm-switch datavalue="bind:defaultdownlinkspeed" name="Qod_downlink_speed"
+                                                dataset="bind:Variables.stvQodSizes.dataSet" datafield="value"
+                                                displayfield="displayName" class="switch-secondary"></wm-switch>
+                                        </wm-container>
+                                    </wm-composite>
+                                </wm-container>
+                            </wm-gridcolumn>
+                        </wm-gridrow>
+                        <wm-gridrow name="gridrow1">
+                            <wm-gridcolumn columnwidth="12" name="gridcolumn1">
+                                <wm-label padding="unset" class="p f-xs font-semibold" type="p"
+                                    name="Duration_Header_Label" caption="bind:appLocale.Duration_Header_Label">
+                                </wm-label>
+                            </wm-gridcolumn>
+                        </wm-gridrow>
+                        <wm-gridrow name="gridrow2" class="duration-col-row">
+                            <wm-gridcolumn columnwidth="12" name="gridcolumn3" class="col-xs-12"
+                                padding="0px unset unset unset">
+                                <wm-container name="durationTImeOptionContainer" show="bind:showtiomeselection">
+                                    <wm-composite name="composite1" class="col-md-12 " width="100%">
+                                        <wm-container name="durationCustomContianer" show="bind:showtiomeselection"
+                                            width="100%">
+                                            <wm-switch name="qodDurationTImeSelection"
+                                                dataset="bind:Variables.stvTimeValues.dataSet" datafield="Value"
+                                                displayfield="displayName" class="switch-tertiary" disabled="false"
+                                                on-change="qodDurationTImeSelectionChange($event, widget, newVal, oldVal)">
+                                            </wm-switch>
+                                        </wm-container>
+                                    </wm-composite>
+                                </wm-container>
+                                <wm-container name="container14" show="false">
+                                    <wm-button class="btn-default btn-qod-custom"
+                                        caption="bind:appLocale.Duration_Custom_Label" type="button" margin="unset"
+                                        name="custom_button" show="bind:showcustom&amp;&amp;showtiomeselection"
+                                        on-click="custom_buttonClick($event, widget)"></wm-button>
+                                </wm-container>
+                            </wm-gridcolumn>
+                        </wm-gridrow>
+                        <wm-gridrow name="gridrow4" class="duration-select-row">
+                            <wm-gridcolumn columnwidth="6" name="gridcolumn6" class="col-xs-6"
+                                padding="unset 5px unset unset">
+                                <wm-composite name="composite3" width="100%" class="col-md-12">
+                                    <wm-container name="DurationHoursContainer"
+                                        show="bind:!showtiomeselection||showcustom" width="100%">
+                                        <wm-select name="DurationCustomHours"
+                                            datavalue="bind:Variables.stvDurationHours.dataSet"
+                                            dataset="bind:Variables.stvDurationHours.dataSet" datafield="value"
+                                            displayfield="displayName" class="select-qod"
+                                            on-change="DurationCustomHoursChange($event, widget, newVal, oldVal)">
+                                        </wm-select>
+                                    </wm-container>
+                                </wm-composite>
+                            </wm-gridcolumn>
+                            <wm-gridcolumn columnwidth="6" name="gridcolumn7" class="col-xs-6"
+                                padding="unset unset unset 5px">
+                                <wm-composite name="composite2" class="col-md-12" width="100%">
+                                    <wm-container name="durationMinutesContainer"
+                                        show="bind:!showtiomeselection||showcustom" width="100%">
+                                        <wm-select name="DurationCustomMintes"
+                                            dataset="bind:Variables.stvDuratonMinutes.dataSet" datafield="values"
+                                            displayfield="displayName" class="select-qod"
+                                            on-change="DurationCustomMintesChange($event, widget, newVal, oldVal)">
+                                        </wm-select>
+                                    </wm-container>
+                                </wm-composite>
+                            </wm-gridcolumn>
+                        </wm-gridrow>
+                    </wm-layoutgrid>
+                </wm-container>
+            </wm-gridcolumn>
+        </wm-gridrow>
+        <wm-gridrow name="gridrow10">
+            <wm-gridcolumn columnwidth="12" name="gridcolumn14" class="ptb-0">
+                <wm-container name="sliderContainer" content="SliderPartial" show="bind:progressbarview">
+                    <wm-param name="timeselection" value="bind:Variables.stvTimeValues.dataSet" type="string">
+                    </wm-param>
+                    <wm-param name="durationminutesdata" value="bind:Variables.stvDuratonMinutes.dataSet" type="string">
+                    </wm-param>
+                    <wm-param name="durationhoursdata" value="bind:Variables.stvDurationHours.dataSet" type="string">
+                    </wm-param>
+                </wm-container>
+            </wm-gridcolumn>
+        </wm-gridrow>
+        <wm-gridrow name="gridrow19">
+            <wm-gridcolumn columnwidth="12" name="gridcolumn22" class="ptb-0" padding="unset unset unset 16px">
+                <wm-container name="container11" show="bind:SuccessMessage" padding="8px unset unset unset">
+                    <wm-label padding="unset" class="text-success f-xs" type="p" name="label12"
+                        caption="Boost successful!"></wm-label>
+                    <wm-label padding="unset" class="text-success f-xs" type="p" name="labelSuccesMessage"
+                        caption="bind:SuccessMessage" show="false"></wm-label>
+                </wm-container>
+            </wm-gridcolumn>
+        </wm-gridrow>
+        <wm-gridrow name="gridrow18">
+            <wm-gridcolumn columnwidth="12" name="gridcolumn21" class="ptb-0" padding="unset unset unset 16px">
+                <wm-container name="container12" show="bind:ErrorMessage" padding="8px unset unset unset">
+                    <wm-label padding="unset" class="text-danger f-xs" type="p" name="label13"
+                        caption="Boost failed! Try again or contact administrator"></wm-label>
+                    <wm-label padding="unset" class="text-danger f-xs" type="p" name="labelErrorMessage"
+                        caption="bind:ErrorMessage" show="false"></wm-label>
+                </wm-container>
+            </wm-gridcolumn>
+        </wm-gridrow>
+        <wm-gridrow name="gridrow20">
+            <wm-gridcolumn columnwidth="12" name="gridcolumn21_1" class="ptb-0" padding="unset unset unset 16px">
+                <wm-label padding="unset" class="p text-danger f-xs" type="p" name="label14" show="false"
+                    caption="Please select duration"></wm-label>
+            </wm-gridcolumn>
+        </wm-gridrow>
+        <wm-gridrow name="gridrow11">
+            <wm-gridcolumn columnwidth="12" name="gridcolumn14_1" class="col-xs-12 boost-btn ptb-0">
+                <wm-button class="btn-primary btn-block btn-large" caption="bind:appLocale.QOD_BOOST_BUTTON_LABEL"
+                    type="button" margin="10px unset" name="boostQOD" on-click="boostQODClick($event, widget)"
+                    disabled="bind:BoostQodDisabled ? true : false"></wm-button>
+            </wm-gridcolumn>
+        </wm-gridrow>
+    </wm-layoutgrid>
+    <wm-dialog dialogtype="design-dialog" modal="true" title="" iconclass="" name="successDialog">
+        <wm-layoutgrid name="layoutgrid1">
+            <wm-gridrow name="gridrow1">
+                <wm-gridcolumn columnwidth="12" name="gridcolumn1">
+                    <wm-label padding="unset" class="p" type="p" name="label5"
+                        caption="bind:appLocale.QOD_Success_Message"></wm-label>
+                </wm-gridcolumn>
+            </wm-gridrow>
+            <wm-gridrow name="gridrow2">
+                <wm-gridcolumn columnwidth="12" name="gridcolumn3">
+                    <wm-label padding="unset 0.5em" caption="bind:SuccessMessage" name="label3"></wm-label>
+                </wm-gridcolumn>
+            </wm-gridrow>
+            <wm-gridrow name="gridrow3">
+                <wm-gridcolumn columnwidth="12" name="gridcolumn3_1">
+                    <wm-button class="btn-default" caption="DONE" type="button" margin="unset" name="QODSuccessButton"
+                        on-click="QODSuccessButtonClick($event, widget)" on-tap="QODSuccessButtonTap($event, widget)">
+                    </wm-button>
+                </wm-gridcolumn>
+            </wm-gridrow>
+        </wm-layoutgrid>
+    </wm-dialog>
+    <wm-dialog dialogtype="design-dialog" modal="true" title="" iconclass="" name="errordialog">
+        <wm-layoutgrid name="layoutgrid2">
+            <wm-gridrow name="gridrow4">
+                <wm-gridcolumn columnwidth="12" name="gridcolumn4">
+                    <wm-label padding="unset 0.5em" caption="bind:appLocale.QOD_Error_Message" name="label3_1">
+                    </wm-label>
+                </wm-gridcolumn>
+            </wm-gridrow>
+            <wm-gridrow name="gridrow5">
+                <wm-gridcolumn columnwidth="12" name="gridcolumn6">
+                    <wm-label padding="unset 0.5em" caption="bind:ErrorMessage" name="label5_1"></wm-label>
+                </wm-gridcolumn>
+            </wm-gridrow>
+        </wm-layoutgrid>
+    </wm-dialog>
+</wm-prefab-container>

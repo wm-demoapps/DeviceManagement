@@ -1,0 +1,137 @@
+{
+  "basePath" : "${rest.qrGetAllDeviceCategoriesType.basepath}",
+  "paths" : {
+    "/DeviceManagement/queryExecutor/queries/qrGetAllDeviceCategoriesType" : {
+      "x-WM-BASE_PATH" : "/DeviceManagement/queryExecutor/queries/qrGetAllDeviceCategoriesType",
+      "x-WM-TAG" : "qrGetAllDeviceCategoriesType",
+      "x-WM-RELATIVE_PATH" : "",
+      "get" : {
+        "x-WM-METHOD_NAME" : "invoke",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY",
+        "produces" : [ "application/json" ],
+        "operationId" : "qrGetAllDeviceCategoriesType_invoke",
+        "responses" : {
+          "200" : {
+            "schema" : {
+              "$ref" : "#/definitions/RootResponse"
+            },
+            "description" : "Success"
+          }
+        },
+        "parameters" : [ {
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "in" : "query",
+          "name" : "size",
+          "format" : "string",
+          "description" : "size",
+          "type" : "string",
+          "required" : false,
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        }, {
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "in" : "query",
+          "name" : "page",
+          "format" : "string",
+          "description" : "page",
+          "type" : "string",
+          "required" : false,
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        } ],
+        "tags" : [ "qrGetAllDeviceCategoriesType" ],
+        "consumes" : [ "application/json" ]
+      },
+      "x-WM-COMPLETE_PATH" : "${rest.qrGetAllDeviceCategoriesType.scheme}://${rest.qrGetAllDeviceCategoriesType.host}${rest.qrGetAllDeviceCategoriesType.basepath}/DeviceManagement/queryExecutor/queries/qrGetAllDeviceCategoriesType"
+    }
+  },
+  "host" : "${rest.qrGetAllDeviceCategoriesType.host}",
+  "schemes" : [ "${rest.qrGetAllDeviceCategoriesType.scheme}" ],
+  "definitions" : {
+    "Response.contentEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "qrGetAllDeviceCategoriesType.Response.contentEntryItem",
+      "x-WM-TAGS" : [ "qrGetAllDeviceCategoriesType" ],
+      "required" : [ "name", "noOfDevices", "totalDevices" ],
+      "properties" : {
+        "noOfDevices" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "totalDevices" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "name" : {
+          "type" : "string"
+        }
+      }
+    },
+    "java.lang.Object" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "qrGetAllDeviceCategoriesType.java.lang.Object",
+      "x-WM-TAGS" : [ "qrGetAllDeviceCategoriesType" ]
+    },
+    "RootResponse" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "qrGetAllDeviceCategoriesType.RootResponse",
+      "x-WM-TAGS" : [ "qrGetAllDeviceCategoriesType" ],
+      "required" : [ "content", "empty", "first", "last", "number", "numberOfElements", "size", "sort", "totalElements", "totalPages" ],
+      "properties" : {
+        "number" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "last" : {
+          "type" : "boolean"
+        },
+        "size" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "numberOfElements" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "totalPages" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "sort" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/java.lang.Object"
+          }
+        },
+        "content" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.contentEntryItem"
+          }
+        },
+        "first" : {
+          "type" : "boolean"
+        },
+        "totalElements" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "empty" : {
+          "type" : "boolean"
+        }
+      }
+    }
+  },
+  "swagger" : "2.0",
+  "info" : {
+    "x-WM-USE_PROXY_FOR_WEB" : true,
+    "x-WM-USE_PROXY_FOR_MOBILE" : true,
+    "x-WM-API_ID" : "255b7e7b-f323-4b79-8d3f-6a001ce53221",
+    "x-WM-SERVICE_ID" : "onwavemaker",
+    "version" : "2.0",
+    "x-WM-SERVICE_TYPE" : "RestService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "tags" : [ {
+    "name" : "qrGetAllDeviceCategoriesType"
+  } ]
+}

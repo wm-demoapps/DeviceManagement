@@ -1,0 +1,6 @@
+{
+  "id" : "getAlertsAllCategories",
+  "type" : "RestService",
+  "title" : "getAlertsAllCategories",
+  "mockEnabled" : false
+}

@@ -1,0 +1,56 @@
+<wm-partial name="partial1">
+    <wm-list name="deviceList" listclass="list-group" class="list-card list-device-list-dark"
+        dataset="bind:Variables.deviceListModel.dataSet" itemsperrow="xs-1 sm-1 md-1 lg-1" direction="vertical"
+        on-select="deviceListSelect(widget, $data)">
+        <wm-listtemplate layout="inline" name="listtemplate1">
+            <wm-container name="listItemContainer" class="list-item container-device-card" direction="column" gap="12"
+                alignment="top-left" width="fill" height="hug">
+                <wm-container name="headerRow" class="header container-device-header-row" direction="row" gap="auto"
+                    alignment="center" width="fill" height="hug">
+                    <wm-container name="locationGroup" class="location" direction="row" gap="8" alignment="middle-left"
+                        width="hug" height="hug">
+                        <wm-icon name="locationIcon" iconclass="wi wi-location-pin" iconsize="16"></wm-icon>
+                        <wm-label name="locationLabel" caption="bind:Variables.deviceListModel.dataSet[$i].location"
+                            class="text-sm label-device-location"></wm-label>
+                    </wm-container>
+                    <wm-label name="vehicleTypeLabel" caption="bind:Variables.deviceListModel.dataSet[$i].vehicleType"
+                        class="text-sm label-device-vehicle-type"></wm-label>
+                </wm-container>
+                <wm-container name="deviceInfoRow" class="device-info" direction="column" gap="4" alignment="top-left"
+                    width="fill" height="hug">
+                    <wm-label name="deviceNameLabel" caption="bind:Variables.deviceListModel.dataSet[$i].deviceName"
+                        class="text-lg font-bold label-device-name"></wm-label>
+                    <wm-label name="deviceModelLabel" caption="bind:Variables.deviceListModel.dataSet[$i].deviceModel"
+                        class="text-sm text-muted label-device-model"></wm-label>
+                </wm-container>
+                <wm-container name="statusRow" class="status container-device-status-row" direction="row" gap="auto"
+                    alignment="center" width="fill" height="hug">
+                    <wm-container name="statusIndicatorGroup" class="status-group" direction="row" gap="8"
+                        alignment="middle-left" width="hug" height="hug">
+                        <wm-picture name="statusIndicator" picturesource="https://via.placeholder.com/12"
+                            alttext="Status indicator" width="12px" height="12px" shape="circle"
+                            conditionalclass="bind:(Variables.deviceListModel.dataSet[$i].status === 'Online' ? 'status-online' : 'status-offline')">
+                        </wm-picture>
+                        <wm-label name="statusLabel" caption="bind:Variables.deviceListModel.dataSet[$i].status"
+                            class="text-sm label-device-status"></wm-label>
+                    </wm-container>
+                    <wm-label name="congestionLabel"
+                        caption="bind:Variables.deviceListModel.dataSet[$i].congestionLevel"
+                        class="text-sm label-device-congestion"></wm-label>
+                </wm-container>
+                <wm-container name="errorMessageContainer" class="error" direction="row" gap="8" alignment="middle-left"
+                    width="fill" height="hug" show="bind:Variables.deviceListModel.dataSet[$i].hasConnectionError">
+                    <wm-label name="errorMessageLabel" caption="bind:Variables.deviceListModel.dataSet[$i].errorMessage"
+                        class="text-danger text-sm label-device-error"></wm-label>
+                </wm-container>
+                <wm-container name="footerRow" class="footer container-device-footer-row" direction="row" gap="auto"
+                    alignment="center" width="fill" height="hug">
+                    <wm-label name="lastRefreshedLabel"
+                        caption="bind:Variables.deviceListModel.dataSet[$i].lastRefreshed"
+                        class="text-sm text-muted label-device-timestamp"></wm-label>
+                    <wm-icon name="arrowIcon" iconclass="wi wi-chevron-right" iconsize="16"></wm-icon>
+                </wm-container>
+            </wm-container>
+        </wm-listtemplate>
+    </wm-list>
+</wm-partial>

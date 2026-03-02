@@ -1,0 +1,6 @@
+{
+  "id" : "getDeviceAggregator",
+  "type" : "RestService",
+  "title" : "getDeviceAggregator",
+  "mockEnabled" : false
+}

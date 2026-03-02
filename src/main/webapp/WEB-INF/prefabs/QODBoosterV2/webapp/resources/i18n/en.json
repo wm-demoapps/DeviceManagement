@@ -1,0 +1,25 @@
+{
+  "messages" : {
+    "size_dis_Label" : "small - 2-10mbps | medium - 10-50mbps | large - 50-150mbps",
+    "QOD_SIZES" : "Range references",
+    "QOD_Error_Message" : "Boost Request Failed",
+    "QOD_Success_Message" : "Boost has successful!",
+    "QOD_BOOST_BUTTON_LABEL" : "Boost QOD",
+    "QOD_DOWNLINK_HEADER_LABEL" : "DOWNLINK",
+    "QOD_Uplink_Header_Label" : "UPLINK",
+    "QOD_Header" : "Boost QoD",
+    "Duration_Custom_Label" : "Custom",
+    "Duration_Header_Label" : "Duration"
+  },
+  "formats" : {
+    "date" : "MMM d, y",
+    "time" : "h:mm:ss a",
+    "currency" : "USD"
+  },
+  "files" : {
+    "angular" : "en",
+    "fullCalendar" : null,
+    "moment" : null
+  },
+  "prefabMessages" : { }
+}

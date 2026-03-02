@@ -1,0 +1,28 @@
+[ {
+  "name" : "QODBoosterV2",
+  "version" : "0.0.1",
+  "readableVersion" : null,
+  "platformVersion" : null,
+  "publisherId" : "ent126b0f24d244",
+  "publisherName" : "ps-team",
+  "artifactType" : "PREFAB",
+  "artifactDependencyList" : null
+}, {
+  "name" : "QoS_Profiles",
+  "version" : "0.0.1",
+  "readableVersion" : null,
+  "platformVersion" : null,
+  "publisherId" : "ent126b0f24d244",
+  "publisherName" : "ps-team",
+  "artifactType" : "PREFAB",
+  "artifactDependencyList" : null
+}, {
+  "name" : "Secure_Auth",
+  "version" : "0.0.2",
+  "readableVersion" : null,
+  "platformVersion" : null,
+  "publisherId" : "ent126b0f24d244",
+  "publisherName" : "ps-team",
+  "artifactType" : "PREFAB",
+  "artifactDependencyList" : null
+} ]

@@ -1,0 +1,76 @@
+{
+  "stvQODDurationHours" : {
+    "_id" : "wm-stvQODDurationHours-wm.Variable-1744974626530",
+    "name" : "stvQODDurationHours",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "displayName" : "0 hour",
+      "value" : "0"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvQODDurationMinutes" : {
+    "_id" : "wm-stvQODDurationMinutes-wm.Variable-1744974598293",
+    "name" : "stvQODDurationMinutes",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "displayName" : "0 minutes",
+      "values" : "0"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvQODslidersizemapping" : {
+    "_id" : "wm-stvQODslidersizemapping-wm.Variable-1744963720464",
+    "name" : "stvQODslidersizemapping",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "size" : "n",
+      "dataValue" : "0",
+      "displayName" : "None",
+      "range" : "0mbps"
+    }, {
+      "size" : "s",
+      "dataValue" : "1",
+      "displayName" : "small",
+      "range" : "2-10mbps"
+    }, {
+      "size" : "m",
+      "dataValue" : "2",
+      "displayName" : "medium",
+      "range" : "10-50mbps"
+    }, {
+      "size" : "l",
+      "dataValue" : "3",
+      "displayName" : "large",
+      "range" : "50-150mbps"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvTimeOptions" : {
+    "_id" : "wm-stvTimeOptions-wm.Variable-1744972880608",
+    "name" : "stvTimeOptions",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  }
+}

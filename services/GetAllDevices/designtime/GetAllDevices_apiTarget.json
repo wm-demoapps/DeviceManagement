@@ -1,0 +1,230 @@
+{
+  "swagger" : "2.0",
+  "info" : {
+    "version" : "2.0",
+    "x-WM-USE_PROXY_FOR_WEB" : true,
+    "x-WM-USE_PROXY_FOR_MOBILE" : true,
+    "x-WM-API_ID" : "061d4c03-b15d-4364-9dc1-2fb7ce0c2a6d",
+    "x-WM-SERVICE_ID" : "onwavemaker",
+    "x-WM-SERVICE_TYPE" : "RestService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "host" : "devicemanagementservice-develop.onwavemaker.com",
+  "basePath" : "/services",
+  "tags" : [ {
+    "name" : "GetAllDevices"
+  } ],
+  "schemes" : [ "https" ],
+  "paths" : {
+    "/DeviceManagement/Device" : {
+      "get" : {
+        "tags" : [ "GetAllDevices" ],
+        "operationId" : "GetAllDevices_invoke",
+        "consumes" : [ "application/json" ],
+        "produces" : [ "application/json" ],
+        "parameters" : [ {
+          "name" : "size",
+          "in" : "query",
+          "description" : "size",
+          "required" : false,
+          "type" : "string",
+          "format" : "string",
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        }, {
+          "name" : "page",
+          "in" : "query",
+          "description" : "page",
+          "required" : false,
+          "type" : "string",
+          "format" : "string",
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "Success",
+            "schema" : {
+              "$ref" : "#/definitions/RootResponse"
+            }
+          }
+        },
+        "x-WM-METHOD_NAME" : "invoke",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY"
+      },
+      "x-WM-BASE_PATH" : "/DeviceManagement/Device",
+      "x-WM-TAG" : "GetAllDevices",
+      "x-WM-RELATIVE_PATH" : "",
+      "x-WM-COMPLETE_PATH" : "${rest.GetAllDevices.scheme}://${rest.GetAllDevices.host}${rest.GetAllDevices.basepath}/DeviceManagement/Device"
+    }
+  },
+  "definitions" : {
+    "Response.ipv4addressByIpv4address" : {
+      "required" : [ "id", "publicAddress", "publicPort" ],
+      "properties" : {
+        "publicPort" : {
+          "type" : "string"
+        },
+        "publicAddress" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "integer",
+          "format" : "int32"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "GetAllDevices.Response.ipv4addressByIpv4address",
+      "x-WM-TAGS" : [ "GetAllDevices" ]
+    },
+    "Response.contentEntryItem" : {
+      "required" : [ "brand", "brandId", "categoryId", "description", "deviceCategory", "deviceId", "imsi", "ipv4address", "ipv4addressByIpv4address", "ipv6address", "latitude", "longitude", "networkAccessIdentifier", "phoneNumber" ],
+      "properties" : {
+        "ipv4address" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "latitude" : {
+          "type" : "string"
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "networkAccessIdentifier" : {
+          "type" : "string"
+        },
+        "imsi" : {
+          "type" : "string"
+        },
+        "deviceId" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "ipv4addressByIpv4address" : {
+          "$ref" : "#/definitions/Response.ipv4addressByIpv4address"
+        },
+        "phoneNumber" : {
+          "type" : "string"
+        },
+        "deviceCategory" : {
+          "$ref" : "#/definitions/Response.deviceCategory"
+        },
+        "brandId" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "ipv6address" : {
+          "type" : "string"
+        },
+        "brand" : {
+          "$ref" : "#/definitions/Response.brand"
+        },
+        "categoryId" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "longitude" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "GetAllDevices.Response.contentEntryItem",
+      "x-WM-TAGS" : [ "GetAllDevices" ]
+    },
+    "Response.brand" : {
+      "required" : [ "brandName", "categoryId", "deviceCategory", "id", "model", "type" ],
+      "properties" : {
+        "brandName" : {
+          "type" : "string"
+        },
+        "deviceCategory" : {
+          "$ref" : "#/definitions/Response.deviceCategory"
+        },
+        "model" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "type" : {
+          "type" : "string"
+        },
+        "categoryId" : {
+          "type" : "integer",
+          "format" : "int32"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "GetAllDevices.Response.brand",
+      "x-WM-TAGS" : [ "GetAllDevices" ]
+    },
+    "Response.deviceCategory" : {
+      "required" : [ "deviceCategoryId", "name" ],
+      "properties" : {
+        "deviceCategoryId" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "name" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "GetAllDevices.Response.deviceCategory",
+      "x-WM-TAGS" : [ "GetAllDevices" ]
+    },
+    "java.lang.Object" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "GetAllDevices.java.lang.Object",
+      "x-WM-TAGS" : [ "GetAllDevices" ]
+    },
+    "RootResponse" : {
+      "required" : [ "content", "empty", "first", "last", "number", "numberOfElements", "size", "sort", "totalElements", "totalPages" ],
+      "properties" : {
+        "number" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "last" : {
+          "type" : "boolean"
+        },
+        "size" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "numberOfElements" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "totalPages" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "sort" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/java.lang.Object"
+          },
+          "x-WM-IS_LIST" : true
+        },
+        "content" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.contentEntryItem"
+          },
+          "x-WM-IS_LIST" : true
+        },
+        "first" : {
+          "type" : "boolean"
+        },
+        "totalElements" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "empty" : {
+          "type" : "boolean"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "GetAllDevices.RootResponse",
+      "x-WM-TAGS" : [ "GetAllDevices" ]
+    }
+  }
+}

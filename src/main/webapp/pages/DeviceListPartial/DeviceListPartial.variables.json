@@ -1,0 +1,33 @@
+{
+  "deviceListModel" : {
+    "_id" : "wm-deviceListModel-wm.Variable-1770964532543",
+    "name" : "deviceListModel",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "location" : "316, West 9th Street, Dav...",
+      "vehicleType" : "Vehicle Tracking",
+      "deviceName" : "CalAmp",
+      "deviceModel" : "VT_0001",
+      "status" : "Offline",
+      "congestionLevel" : "Low Congestion",
+      "hasConnectionError" : true,
+      "errorMessage" : "Device Connection Lost",
+      "lastRefreshed" : "Last refreshed 12 minutes ago"
+    }, {
+      "location" : "809, Congress Avenue, Dow...",
+      "vehicleType" : "Vehicle Tracking",
+      "deviceName" : "CalAmp",
+      "deviceModel" : "VT_0002",
+      "status" : "Online",
+      "congestionLevel" : "Medium Congestion",
+      "hasConnectionError" : false,
+      "errorMessage" : "",
+      "lastRefreshed" : "Last refreshed 12 minutes ago"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false
+  }
+}

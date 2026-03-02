@@ -1,0 +1,276 @@
+{
+  "basePath" : "${rest.PostQOD.basepath}",
+  "paths" : {
+    "/sessions" : {
+      "post" : {
+        "x-WM-METHOD_NAME" : "invoke",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY",
+        "produces" : [ "application/json" ],
+        "operationId" : "PostQOD_invoke",
+        "responses" : {
+          "200" : {
+            "schema" : {
+              "$ref" : "#/definitions/RootResponse"
+            },
+            "description" : "Success"
+          }
+        },
+        "parameters" : [ {
+          "schema" : {
+            "$ref" : "#/definitions/RootRequest"
+          },
+          "in" : "body",
+          "name" : "RequestBody",
+          "description" : "RequestBody",
+          "x-WM-FULLY_QUALIFIED_TYPE" : "java.lang.Object",
+          "required" : false
+        } ],
+        "tags" : [ "PostQOD" ],
+        "consumes" : [ "application/json" ]
+      },
+      "x-WM-BASE_PATH" : "/sessions",
+      "x-WM-TAG" : "PostQOD",
+      "x-WM-RELATIVE_PATH" : "",
+      "x-WM-COMPLETE_PATH" : "${rest.PostQOD.scheme}://${rest.PostQOD.host}${rest.PostQOD.basepath}/sessions"
+    }
+  },
+  "host" : "${rest.PostQOD.host}",
+  "schemes" : [ "${rest.PostQOD.scheme}" ],
+  "definitions" : {
+    "Request.device" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "PostQOD.Request.device",
+      "x-WM-TAGS" : [ "PostQOD" ],
+      "required" : [ "ipv4Address", "networkAccessIdentifier", "phoneNumber" ],
+      "properties" : {
+        "phoneNumber" : {
+          "type" : "string"
+        },
+        "ipv4Address" : {
+          "$ref" : "#/definitions/Request.ipv4Address"
+        },
+        "networkAccessIdentifier" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Request.applicationServer" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "PostQOD.Request.applicationServer",
+      "x-WM-TAGS" : [ "PostQOD" ],
+      "required" : [ "ipv4Address" ],
+      "properties" : {
+        "ipv4Address" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.applicationServer" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "PostQOD.Response.applicationServer",
+      "x-WM-TAGS" : [ "PostQOD" ],
+      "required" : [ "ipv4Address", "ipv6Address" ],
+      "properties" : {
+        "ipv6Address" : {
+          "type" : "string"
+        },
+        "ipv4Address" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.devicePorts" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "PostQOD.Response.devicePorts",
+      "x-WM-TAGS" : [ "PostQOD" ],
+      "required" : [ "ports", "ranges" ],
+      "properties" : {
+        "ranges" : {
+          "$ref" : "#/definitions/Response.ranges"
+        },
+        "ports" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.device" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "PostQOD.Response.device",
+      "x-WM-TAGS" : [ "PostQOD" ],
+      "required" : [ "ipv4Address", "ipv6Address", "networkAccessIdentifier", "phoneNumber" ],
+      "properties" : {
+        "phoneNumber" : {
+          "$ref" : "#/definitions/Response.phoneNumber"
+        },
+        "ipv6Address" : {
+          "type" : "string"
+        },
+        "ipv4Address" : {
+          "$ref" : "#/definitions/Response.ipv4Address"
+        },
+        "networkAccessIdentifier" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.applicationServerPorts" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "PostQOD.Response.applicationServerPorts",
+      "x-WM-TAGS" : [ "PostQOD" ],
+      "required" : [ "ports", "ranges" ],
+      "properties" : {
+        "ranges" : {
+          "$ref" : "#/definitions/Response.ranges"
+        },
+        "ports" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.ipv4Address" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "PostQOD.Response.ipv4Address",
+      "x-WM-TAGS" : [ "PostQOD" ],
+      "required" : [ "privateAddress", "publicAddress", "publicPort" ],
+      "properties" : {
+        "privateAddress" : {
+          "type" : "string"
+        },
+        "publicPort" : {
+          "type" : "string"
+        },
+        "publicAddress" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.0" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "PostQOD.Response.0",
+      "x-WM-TAGS" : [ "PostQOD" ],
+      "required" : [ "from", "to" ],
+      "properties" : {
+        "from" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "to" : {
+          "format" : "int32",
+          "type" : "integer"
+        }
+      }
+    },
+    "Response.ranges" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "PostQOD.Response.ranges",
+      "x-WM-TAGS" : [ "PostQOD" ],
+      "required" : [ "0" ],
+      "properties" : {
+        "0" : {
+          "$ref" : "#/definitions/Response.0"
+        }
+      }
+    },
+    "Response.webhook" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "PostQOD.Response.webhook",
+      "x-WM-TAGS" : [ "PostQOD" ],
+      "required" : [ "notificationAuthToken", "notificationUrl" ],
+      "properties" : {
+        "notificationUrl" : {
+          "type" : "string"
+        },
+        "notificationAuthToken" : {
+          "type" : "string"
+        }
+      }
+    },
+    "RootRequest" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "PostQOD.RootRequest",
+      "x-WM-TAGS" : [ "PostQOD" ],
+      "required" : [ "applicationServer", "device", "duration", "qosProfile" ],
+      "properties" : {
+        "duration" : {
+          "type" : "string"
+        },
+        "qosProfile" : {
+          "type" : "string"
+        },
+        "applicationServer" : {
+          "$ref" : "#/definitions/Request.applicationServer"
+        },
+        "device" : {
+          "$ref" : "#/definitions/Request.device"
+        }
+      }
+    },
+    "Response.phoneNumber" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "PostQOD.Response.phoneNumber",
+      "x-WM-TAGS" : [ "PostQOD" ]
+    },
+    "Request.ipv4Address" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "PostQOD.Request.ipv4Address",
+      "x-WM-TAGS" : [ "PostQOD" ],
+      "required" : [ "publicAddress", "publicPort" ],
+      "properties" : {
+        "publicPort" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "publicAddress" : {
+          "type" : "string"
+        }
+      }
+    },
+    "RootResponse" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "PostQOD.RootResponse",
+      "x-WM-TAGS" : [ "PostQOD" ],
+      "required" : [ "applicationServer", "applicationServerPorts", "device", "devicePorts", "duration", "expiresAt", "notificationAuthToken", "notificationUrl", "qosProfile", "qosStatus", "sessionId", "startedAt", "webhook" ],
+      "properties" : {
+        "notificationUrl" : {
+          "type" : "string"
+        },
+        "webhook" : {
+          "$ref" : "#/definitions/Response.webhook"
+        },
+        "applicationServerPorts" : {
+          "$ref" : "#/definitions/Response.applicationServerPorts"
+        },
+        "startedAt" : {
+          "type" : "string"
+        },
+        "sessionId" : {
+          "type" : "string"
+        },
+        "expiresAt" : {
+          "type" : "string"
+        },
+        "devicePorts" : {
+          "$ref" : "#/definitions/Response.devicePorts"
+        },
+        "duration" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "qosProfile" : {
+          "type" : "string"
+        },
+        "qosStatus" : {
+          "type" : "string"
+        },
+        "applicationServer" : {
+          "$ref" : "#/definitions/Response.applicationServer"
+        },
+        "notificationAuthToken" : {
+          "type" : "string"
+        },
+        "device" : {
+          "$ref" : "#/definitions/Response.device"
+        }
+      }
+    }
+  },
+  "swagger" : "2.0",
+  "info" : {
+    "x-WM-USE_PROXY_FOR_WEB" : true,
+    "x-WM-USE_PROXY_FOR_MOBILE" : true,
+    "x-WM-API_ID" : "0ed5b40f-262a-4c70-bfcf-18623e9ee5df",
+    "x-WM-SERVICE_ID" : "wavemakeronline",
+    "version" : "2.0",
+    "x-WM-SERVICE_TYPE" : "RestService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "tags" : [ {
+    "name" : "PostQOD"
+  } ]
+}

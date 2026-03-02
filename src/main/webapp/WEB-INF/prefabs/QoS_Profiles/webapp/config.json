@@ -1,0 +1,100 @@
+{
+  "displayName" : "QoS Profiles",
+  "group" : "",
+  "iconUrl" : "/resources/images/imagelists/prefab-icon.png",
+  "resources" : {
+    "styles" : [ "/pages/Main/Main.css" ],
+    "scripts" : [ "npm://react-native-svg@15.11.2", "npm://react-icons@5.5.0", "npm://react-native-vector-icons@9.2.0" ]
+  },
+  "properties" : {
+    "downlinkspeed" : {
+      "type" : "string",
+      "displayName" : "DownLinkSpeed",
+      "description" : "DownLinkSpeed\nExample :\"s\"",
+      "bindable" : "in-bound",
+      "value" : "bind:'s'",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "uplinkspeed" : {
+      "type" : "string",
+      "displayName" : "UpLinkSpeed",
+      "description" : "UpLinkSpeed\nExample :\"s\"",
+      "bindable" : "in-bound",
+      "value" : "s",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "sessionid" : {
+      "type" : "string",
+      "displayName" : "Sessionid",
+      "description" : "Sesson Id\nExample:46",
+      "bindable" : "in-bound",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "assetappdetails" : {
+      "type" : "object",
+      "displayName" : "App Specific Asset Details",
+      "description" : "This acts as an inbound property from the app to the Prefab, where a few props need to be displayed on the Prefab.\nDefault Value:\n{\n \"assetname\": \"Asset\",\n \"assetid\": \"12321312\"\n}\n",
+      "bindable" : "in-bound",
+      "value" : "bind:Variables.stvassetappdetailsVariable.dataSet",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "nacspecificdetails" : {
+      "type" : "object",
+      "displayName" : "Network Request Specific Details",
+      "description" : "nacSpecificDetails is used to send the request payload to the Prefab, which will then use it to call the API.\nThis is an in-bound property used set the request params while trigger the API.\nDefault Value:\n{\n \"phoneNumber\": \"\", \"networkAccessIdentifier\": \"\", \"ipV4Address\": \"\"\n}\n",
+      "bindable" : "in-bound",
+      "value" : "bind:Variables.stvRequestDetails.dataSet",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    },
+    "configurationdeatails" : {
+      "type" : "object",
+      "displayName" : "Configuration Specific Details",
+      "description" : "configurationDetails is used to send a few props, such as the labels to display and the icons to include etc\nThis is a configuration-specific details object, like show/hide the widgets and label names etc.,\nDefault Value:\n{ \n\"showuplink\": true, \"showdownlink\": true, \"uplinkheadertitle\": \"UpLink\", \"uplinkheaderShow\": true, \"uplinkicon\": \"bolt\", \"downlinkheadertitle\": \"Downlink\", \"downlinkheadershow\": true, \"downlinkicon\": \"bolt\"\n}\n",
+      "bindable" : "in-bound",
+      "value" : "bind:Variables.stvConfigurationVariable.dataSet",
+      "widget" : "string",
+      "show" : true,
+      "showAt" : "",
+      "disabled" : false
+    }
+  },
+  "methods" : {
+    "setI18n" : {
+      "description" : "This Method used to set the header labels",
+      "parameters" : [ {
+        "name" : "labelNameValuePair",
+        "type" : "any",
+        "description" : "labelNameValuePair"
+      } ],
+      "returnType" : "void",
+      "example" : ""
+    }
+  },
+  "events" : {
+    "onApisuccess" : {
+      "description" : "Callback action which will triggered on api success",
+      "eventData" : "",
+      "displayName" : "Apisuccess"
+    },
+    "onApierror" : {
+      "description" : "Callback action which will triggered on api error",
+      "eventData" : "",
+      "displayName" : "Apierror"
+    }
+  }
+}

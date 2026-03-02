@@ -1,0 +1,34 @@
+{
+  "endpointAddress" : "https://devicemanagementservice-develop.onwavemaker.com/services/DeviceManagement/Alerts",
+  "method" : "GET",
+  "headers" : { },
+  "redirectEnabled" : true,
+  "requestBody" : "",
+  "queryParams" : {
+    "size" : "20",
+    "page" : "1"
+  },
+  "authDetails" : null,
+  "contentType" : "application/json",
+  "multiParamInfoList" : [ ],
+  "urlBasePath" : "/services",
+  "sampleHttpResponseDetails" : {
+    "statusCode" : 200,
+    "headers" : {
+      "Date" : [ "Fri, 13 Feb 2026 09:05:55 GMT" ],
+      "Content-Type" : [ "application/json;charset=UTF-8" ],
+      "Transfer-Encoding" : [ "chunked" ],
+      "Connection" : [ "keep-alive" ],
+      "X-WM-Request-Track-Id" : [ "app.ZZRc6lzS" ],
+      "Cache-Control" : [ "max-age=0" ],
+      "X-XSS-Protection" : [ "1" ],
+      "Content-Security-Policy" : [ "frame-ancestors 'self'" ],
+      "X-Content-Type-Options" : [ "nosniff" ],
+      "Vary" : [ "Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers" ],
+      "Server-Timing" : [ "server;dur=14" ],
+      "ETag" : [ "\"05abab69f4398cca17c83d4af05e66b2b\"" ]
+    },
+    "responseBody" : "{\"content\":[{\"id\":1,\"alertCategoryId\":1,\"deviceId\":1,\"alertDescription\":\"Device Connection lost\",\"createDate\":null,\"readDate\":null,\"expiryDate\":null,\"alertCategory\":{\"id\":1,\"alertCategory\":\"Status\"}}],\"last\":true,\"totalPages\":1,\"totalElements\":11,\"sort\":[],\"first\":true,\"size\":20,\"number\":0,\"numberOfElements\":11,\"empty\":false}",
+    "convertedResponse" : null
+  }
+}

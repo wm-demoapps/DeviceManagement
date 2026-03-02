@@ -1,0 +1,18 @@
+{
+  "messages" : {
+    "QoS_Profile_Header" : "Data Transfer Speed",
+    "DownLink_Header_Label" : "DownLink",
+    "Uplink_Heder_Label" : "UpLink"
+  },
+  "formats" : {
+    "date" : "MMM d, y",
+    "time" : "h:mm:ss a",
+    "currency" : "USD"
+  },
+  "files" : {
+    "angular" : "en",
+    "fullCalendar" : null,
+    "moment" : null
+  },
+  "prefabMessages" : { }
+}

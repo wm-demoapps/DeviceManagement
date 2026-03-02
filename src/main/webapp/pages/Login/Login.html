@@ -1,0 +1,127 @@
+<wm-page name="page1">
+    <wm-content name="content1">
+        <wm-page-content columnwidth="12" name="page_content1">
+            <wm-container direction="column" alignment="top-left" gap="4" width="fill" name="container1"
+                class="app-default-container" variant="default" height="fill" clipcontent="false" wrap="false">
+                <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="container2"
+                    class="app-default-container" variant="default" height="40%" clipcontent="false">
+                    <wm-label caption="Device Management" padding="unset" name="label2" class="p" variant="default:p">
+                    </wm-label>
+                </wm-container>
+                <wm-container direction="column" alignment="top-left" gap="4" width="fill" name="container3"
+                    class="app-default-container" variant="default" height="60%" clipcontent="false" wrap="false">
+                    <wm-form errormessage="" captionposition="top" title="" enctype="application/x-www-form-urlencoded"
+                        method="post" dataset="bind:Variables.stvLoginForm.dataSet" captionalign="left"
+                        name="phoneNumberForm" variant="standard">
+                        <wm-container direction="column" alignment="top-left" gap="4" width="fill" name="container4"
+                            class="app-default-container" variant="default" height="fill" clipcontent="false"
+                            wrap="false">
+                            <wm-label caption="Login with Phone Number" padding="unset" name="label3" class="p"
+                                variant="default:p"></wm-label>
+                            <wm-container direction="row" alignment="top-left" gap="4" width="hug" name="container5"
+                                variant="default" height="hug" clipcontent="false" overflow="No scrolling"
+                                class="app-default-container">
+                                <wm-container direction="row" alignment="middle-left" gap="4" width="30%"
+                                    name="container6" class="app-default-container" variant="default"
+                                    clipcontent="false">
+                                    <wm-form-field widget="select" show="true" type="custom" name="form_field2"
+                                        key="form_field2" variant="standard"
+                                        dataset="bind:Variables.stvPhoneExtNum.dataSet" datafield="dataValue"
+                                        displayfield="dataValue" defaultvalue="+91"></wm-form-field>
+                                </wm-container>
+                                <wm-container direction="row" alignment="middle-left" gap="4" width="70%"
+                                    name="container7" class="app-default-container" variant="default"
+                                    clipcontent="false">
+                                    <wm-form-field name="phoneNumber" show="true" placeholder="Enter text" type="string"
+                                        key="phoneNumber" widget="text" inputtype="number" readonly="false"
+                                        variant="standard" updateon="default"
+                                        on-change="phoneNumberChange($event, widget, newVal, oldVal)"
+                                        on-keypress="phoneNumberKeypress($event, widget)"></wm-form-field>
+                                </wm-container>
+                            </wm-container>
+                        </wm-container>
+                    </wm-form>
+                    <wm-container direction="column" alignment="middle-center" gap="4" width="fill" name="container8"
+                        class="app-default-container" variant="default" wrap="false">
+                        <wm-button class="btn-filled-primary" caption="Continue" type="button" name="continueBtn"
+                            variant="filled:primary" width="100%" on-tap="continueBtnTap($event, widget)"
+                            disabled="true"></wm-button>
+                        <wm-container direction="row" alignment="middle-center" gap="0" width="fill" name="container9"
+                            variant="default" clipcontent="false">
+                            <wm-label caption="By logging in, you agree to our " padding="unset" name="label3_1"
+                                class="p" variant="default:p"></wm-label>
+                            <wm-anchor margin="unset 4px" name="anchor1" variant="standard"
+                                caption="Terms &amp; Conditions"></wm-anchor>
+                        </wm-container>
+                        <wm-label caption="" padding="unset" class="p" variant="default:p" name="label4"></wm-label>
+                    </wm-container>
+                </wm-container>
+            </wm-container>
+        </wm-page-content>
+    </wm-content>
+    <wm-bottomsheet name="dialogSecureloginList" variant="standard" expand="true" showonrender="false">
+        <wm-container direction="column" alignment="middle-center" gap="10" width="fill" name="container14"
+            variant="default" wrap="false" clipcontent="false" height="fill">
+            <wm-container direction="column" alignment="middle-left" gap="4" width="fill" name="container10"
+                class="app-default-container" variant="default" wrap="false" height="fill" clipcontent="false">
+                <wm-label caption="Verification" padding="unset" name="label5" class="p" variant="default:p"></wm-label>
+                <wm-container direction="column" alignment="top-left" gap="20" width="fill" name="container11"
+                    variant="default" clipcontent="false" wrap="false" padding="20px unset unset unset">
+                    <wm-label caption="Please wait while we verify your login" padding="unset" name="label6" class="p"
+                        variant="default:p"></wm-label>
+                    <wm-prefab prefabname="Secure_Auth" name="Secure_Auth1"
+                        phonenumber="bind:Variables.stvLoginForm.dataSet.phoneNumber"
+                        stepdetails="bind:Variables.stvStepDetails.dataSet" on-error="Secure_Auth1Error($event, $data)"
+                        on-success="Secure_Auth1Success($event, $data)"></wm-prefab>
+                </wm-container>
+            </wm-container>
+            <wm-container direction="column" alignment="middle-center" gap="10" width="fill" name="containersuccess"
+                variant="default" clipcontent="false" wrap="false" show="true">
+                <wm-container direction="row" alignment="middle-left" gap="4" width="fill" name="container12"
+                    class="app-default-container" variant="default">
+                    <wm-icon name="icon1" class="fa-xs" variant="default:xs" iconclass="wi wi-check"></wm-icon>
+                    <wm-label caption="Your verification was successful!" padding="unset" name="label7" class="p"
+                        variant="default:p"></wm-label>
+                </wm-container>
+                <wm-button class="btn-filled-default" caption="Go to Dashboard" type="button" name="button2"
+                    variant="filled:default" width="100%" on-tap="Actions.goToPage_DashBoard.invoke()"></wm-button>
+            </wm-container>
+            <wm-container direction="column" alignment="middle-left" gap="10" width="fill" name="containerfailed"
+                variant="default" wrap="false" clipcontent="false" show="true">
+                <wm-container direction="row" alignment="middle-left" gap="4" width="fill" name="container13"
+                    class="app-default-container" variant="default">
+                    <wm-icon name="icon2" class="fa-xs" variant="default:xs" iconclass="wi wi-error"></wm-icon>
+                    <wm-label caption="Your verification failed!" padding="unset" name="label8" class="p"
+                        variant="default:p"></wm-label>
+                </wm-container>
+                <wm-button class="btn-filled-default" caption="Biometric Login" type="button" variant="filled:default"
+                    width="100%" name="button3" on-tap="button3Tap($event, widget)"></wm-button>
+            </wm-container>
+        </wm-container>
+    </wm-bottomsheet>
+    <wm-bottomsheet name="dialogBiometricSuccess" variant="standard">
+        <wm-container direction="column" alignment="middle-center" gap="4" width="fill" name="container17"
+            class="app-default-container" variant="default" wrap="false" height="fill" clipcontent="false">
+            <wm-container direction="column" alignment="middle-center" gap="24" width="fill" name="container18"
+                variant="default" wrap="false" clipcontent="false" height="hug" padding="unset unset 65px unset">
+                <wm-picture resizemode="cover" name="picture1" class="rounded-image" variant="default:rounded"
+                    picturesource="./resources/images/imagelists/Verifiysuccess.png"
+                    pictureplaceholder="./resources/images/imagelists/Verifiysuccess.png" width="80" height="80">
+                </wm-picture>
+                <wm-label caption="Your fingerprint verification was successful!" padding="unset" name="label17"
+                    class="p" variant="default:p"></wm-label>
+            </wm-container>
+            <wm-button class="btn-filled-default" caption="Go to Dashboard" type="button" name="button5_1"
+                variant="filled:default" width="100%" on-tap="Actions.goToPage_DashBoard.invoke()"></wm-button>
+        </wm-container>
+    </wm-bottomsheet>
+    <wm-bottomsheet name="dialogBiometricFailed" variant="standard">
+        <wm-container direction="column" alignment="middle-center" gap="40" width="fill" name="container19"
+            class="app-default-container" variant="default" wrap="false" height="fill" clipcontent="false">
+            <wm-label caption="Your biometric verification  was not successful!" padding="unset" name="label14"
+                class="p" variant="default:p"></wm-label>
+            <wm-button class="btn-filled-default" caption="Close" type="button" name="button6" variant="filled:default"
+                on-tap="Widgets.dialogBiometricFailed.close()" width="100%"></wm-button>
+        </wm-container>
+    </wm-bottomsheet>
+</wm-page>

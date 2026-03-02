@@ -1,0 +1,171 @@
+<wm-page name="page1">
+    <!-- <wm-mobile-navbar name="mobile_navbar1"></wm-mobile-navbar> -->
+    <wm-content name="content1">
+        <wm-page-content columnwidth="12" name="page_content1" backgroundrepeat="no-repeat">
+            <wm-container name="VehicleTrackerContainer" class="space-4 bb-top-container" direction="row"
+                alignment="center" gap="8" width="fill" variant="default" padding="16px" height="hug"
+                clipcontent="false">
+                <wm-button caption="" type="button" name="buttonBack" iconclass="wi wi-keyboard-backspace fa-lg"
+                    on-tap="Actions.goToPreviousPage.invoke()" variant="filled:primary"></wm-button>
+                <wm-container direction="column" width="fill" gap="2" name="containerTitleSection" variant="default">
+                    <wm-label padding="unset" name="label23" caption="Vehicle Tracking" class="h4 font-bold"></wm-label>
+                </wm-container>
+                <wm-icon name="iconSettings" iconclass="wi wi-settings" class="icon-lg icon-muted3"></wm-icon>
+                <wm-icon name="iconstart" iconclass="wi wi-star-border" class="icon-lg icon-muted3"></wm-icon>
+            </wm-container>
+            <wm-container name="ContainerStatus" class="vt-status" direction="column" gap="4" width="fill"
+                variant="default" padding="20px unset unset unset" clipcontent="false" wrap="false" height="hug">
+                <wm-container direction="column" alignment="top-left" gap="4" width="fill" name="containerStatusInside"
+                    variant="default" wrap="false" clipcontent="false" padding="20px 16px unset 16px" height="112px">
+                    <wm-container direction="row" alignment="top-left" gap="8" width="fill" name="containerStatusRow"
+                        padding="4px unset" class="app-default-container" variant="default">
+                        <wm-icon name="iconStatus" iconclass="wi wi-wifi" class="wifi-icon"></wm-icon>
+                        <wm-label padding="unset" name="labelstatus" caption="Online"></wm-label>
+                        <wm-label padding="unset" name="labelStatuslastseen" caption="Last seen : 1 min ago"></wm-label>
+                    </wm-container>
+                    <wm-container direction="row" alignment="top-left" gap="8" width="fill"
+                        name="containerCongestionRow" variant="default" padding="4px unset"
+                        class="app-default-container">
+                        <wm-icon name="iconNetworkCongestion" iconclass="wi wi-control-point-duplicate"
+                            class="wifi-icon"></wm-icon>
+                        <wm-label padding="unset" name="labelNetworkCongestion" caption="High Congestion"></wm-label>
+                        <wm-label padding="unset" name="labelresponseTime" caption="Response Time: 150ms"></wm-label>
+                    </wm-container>
+                </wm-container>
+            </wm-container>
+            <wm-container name="containerLocationdetails" class="app-default-container" direction="column" gap="20"
+                padding="12px 16px" width="fill" variant="default" clipcontent="false">
+                <wm-container direction="row" alignment="center" width="fill" variant="default" name="container8">
+                    <wm-label padding="unset" name="labelLocationDetails" caption="LOCATION DETAILS"></wm-label>
+                </wm-container>
+                <wm-container direction="row" alignment="top-left" width="fill" variant="default" name="container9"
+                    gap="4" wrap="false" class="app-default-container">
+                    <wm-label padding="unset" name="label13" caption="Address:"></wm-label>
+                    <wm-label padding="unset" name="labelAddresValue" caption="316, West 8th Street, Dow..,"
+                        textalign="right"></wm-label>
+                </wm-container>
+                <wm-container direction="row" alignment="top-left" width="fill" variant="default" name="container10"
+                    class="app-default-container">
+                    <wm-label padding="unset" name="label14" caption="Coordinates:"></wm-label>
+                    <wm-label padding="unset" name="labelCoordinatesValue" caption="30.270914  , -97.744916"
+                        textalign="right"></wm-label>
+                </wm-container>
+                <wm-container direction="row" width="fill" variant="default" name="container11">
+                    <wm-button class="btn-primary-outline btn-filled-default" caption="View On Map" type="button"
+                        name="buttonMap" iconclass="wi wi-map-marker" width="100%" disabled="true"
+                        variant="filled:default"></wm-button>
+                </wm-container>
+            </wm-container>
+            <wm-container name="containerQoSProfile" direction="column" gap="12" width="fill" show="true"
+                padding="12px 16px">
+                <wm-container direction="row" alignment="start" width="fill" name="container22" gap="auto">
+                    <wm-label padding="unset" name="label20_1" caption="Data Transfer Speed"></wm-label>
+                    <wm-anchor name="timeCount" caption="00:00" iconclass="wm-sl-l sl-time"></wm-anchor>
+                </wm-container>
+                <wm-container direction="row" alignment="center" gap="12" width="fill" name="container23">
+                    <wm-label padding="unset" name="label21_1" caption="Downlink"></wm-label>
+                    <wm-label padding="unset" name="label22" caption="Large"></wm-label>
+                    <wm-label padding="unset" name="label23" caption="Uplink"></wm-label>
+                    <wm-label padding="unset" name="label24" caption="Small"></wm-label>
+                </wm-container>
+                <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container28"
+                    class="app-default-container" variant="default">
+                    <wm-prefab prefabname="QoS_Profiles" name="QoS_Profiles1" width="100%"
+                        assetappdetails="bind:Variables.stvQodProfileAssetDetails.dataSet"
+                        nacspecificdetails="bind:Variables.stvQodProfileNacSpecificDetails.dataSet"
+                        configurationdeatails="bind:Variables.stvQodProfileConfigarationDetails.dataSet"
+                        downlinkspeed="bind:dounLink === &quot;M&quot; ? &quot;M&quot; : dounLink === &quot;S&quot; ? &quot;S&quot; : dounLink === &quot;L&quot; ? &quot;L&quot; :&quot;S&quot;"
+                        uplinkspeed="bind:upLink === &quot;M&quot; ? &quot;M&quot; : upLink === &quot;S&quot; ? &quot;S&quot; : upLink === &quot;L&quot; ? &quot;Large&quot; :&quot;M&quot;">
+                    </wm-prefab>
+                </wm-container>
+            </wm-container>
+            <wm-container name="containerDeviceInformation" margin="20px 0 0 0" direction="column" gap="20"
+                padding="12px 16px" width="fill" variant="default" class="app-default-container" clipcontent="false">
+                <wm-container direction="row" alignment="center" width="fill" name="container13">
+                    <wm-label padding="unset" caption="DEVICE INFORMATION" name="labelDeviceInformation"></wm-label>
+                </wm-container>
+                <wm-container direction="row" alignment="start" width="fill" name="container14"
+                    class="app-default-container" variant="default" gap="auto">
+                    <wm-label padding="unset" caption="Brand:" name="labelBrand"></wm-label>
+                    <wm-label padding="unset" caption="CalAmp" name="labelBrandValue" textalign="right"></wm-label>
+                </wm-container>
+                <wm-container direction="row" alignment="start" width="fill" name="container15"
+                    class="app-default-container" variant="default" gap="auto">
+                    <wm-label padding="unset" caption="Model:" name="labelModel"></wm-label>
+                    <wm-label padding="unset" caption="LMU-3030" name="labelModelValue" textalign="right"></wm-label>
+                </wm-container>
+                <wm-container direction="row" alignment="start" width="fill" name="container16"
+                    class="app-default-container" variant="default" gap="auto">
+                    <wm-label padding="unset" caption="Type:" name="labelType"></wm-label>
+                    <wm-label padding="unset" caption="Cellular 4G LTE Asset Tracler" name="labelTypeValue"
+                        textalign="right"></wm-label>
+                </wm-container>
+                <wm-container direction="row" alignment="start" width="fill" name="container17"
+                    class="app-default-container" variant="default" gap="auto">
+                    <wm-label padding="unset" caption="Device ID :" name="labelDeviceId"></wm-label>
+                    <wm-label padding="unset" caption="VT_0001" name="labelDeviceIdValue" textalign="right"></wm-label>
+                </wm-container>
+                <wm-container direction="row" alignment="start" width="fill" name="container18"
+                    class="app-default-container" variant="default" gap="auto">
+                    <wm-label padding="unset" caption="Installed:" name="labelInstalled"></wm-label>
+                    <wm-label padding="unset" caption="15/03/2023" name="labelInstalledValue" textalign="right">
+                    </wm-label>
+                </wm-container>
+                <wm-container direction="column" gap="12" width="fill" name="container19">
+                    <wm-button caption="Boost Bandwidth" type="button" width="100%" name="buttonBoostBandwidth"
+                        disabled="bind:!(Variables.stvSelectedDeviceDetails.dataSet.connectivityStatus=='CONNECTED_DATA')"
+                        on-tap="Widgets.dialogQoDBooster.open()"></wm-button>
+                    <wm-container direction="row" gap="auto" width="fill" name="containerExtendTerminate" show="true"
+                        alignment="start" class="app-default-container" variant="default">
+                        <wm-button caption="Extend" type="button" width="100%" name="btnExtend"
+                            on-tap="Widgets.dialogQodExtend.open()"></wm-button>
+                        <wm-button caption="Terminate" type="button" width="100%" name="btnTerminate"
+                            on-tap="Widgets.dialogTerminateQoD.open()"></wm-button>
+                    </wm-container>
+                </wm-container>
+            </wm-container>
+
+        </wm-page-content>
+    </wm-content>
+    <wm-dialog dialogtype="design-dialog" type="page" modal="true" title="" iconclass="" name="dialogQoDBooster"
+        variant="standard" showheader="false">
+        <wm-prefab prefabname="QODBoosterV2" name="QODBoosterV21" showcustom="true"
+            qodsize="bind:Variables.mvQodSizes.dataSet" durationtimedata="bind:Variables.mvDurationData.dataSet"
+            phonenumber="96667327646" deviceipv4address="117.35.4.105" defaultuplinkspeed="bind:&quot;m&quot;"
+            defaultdownlinkspeed="bind:&quot;l&quot;" networkaccessidentifier="test" show="true"></wm-prefab>
+    </wm-dialog>
+    <wm-dialog dialogtype="design-dialog" type="page" modal="true" title="" iconclass="" name="dialogQodExtend"
+        variant="standard" showheader="false">
+        <wm-prefab prefabname="QODBoosterV2" name="QODBoosterV22" showuplink="false" showdownlink="false"
+            showtiomeselection="false" showcustom="true" deviceipv4address="117.35.4.105" phonenumber="96667327646"
+            qodsize="bind:Variables.mvQodSizes.dataSet" defaultuplinkspeed="bind:&quot;m&quot;"
+            defaultdownlinkspeed="bind:&quot;l&quot;"></wm-prefab>
+    </wm-dialog>
+    <wm-dialog dialogtype="design-dialog" type="page" modal="true" title="" iconclass="" name="dialogTerminateQoD"
+        variant="standard" showheader="false" closable="false">
+        <wm-container direction="column" alignment="middle-left" gap="4" width="fill" name="containerTitle"
+            class="app-default-container" variant="default" padding="10px unset" wrap="false">
+            <wm-container direction="row" alignment="start" gap="auto" width="fill" name="container27" variant="default"
+                clipcontent="false">
+                <wm-label caption="Terminate QoD" padding="unset" name="label35" class="h3" variant="default:h3">
+                </wm-label>
+                <wm-button class="btn-filled-default" caption="" type="button" name="button9" variant="filled:default"
+                    iconclass="wi wi-close" on-tap="Widgets.dialogTerminateQoD.close()"></wm-button>
+            </wm-container>
+            <wm-label caption="CalAmp - LMU-3030" padding="unset" name="label38" class="p" variant="default:p">
+            </wm-label>
+        </wm-container>
+        <wm-container direction="column" alignment="top-left" gap="4" width="fill" name="containerButtons"
+            class="app-default-container" variant="default" wrap="false" padding="15px unset unset unset">
+            <wm-label caption="Are you sure you want to terminate device QoD?" padding="unset" name="label36" class="p"
+                variant="default:p"></wm-label>
+            <wm-container direction="row" alignment="start" gap="auto" width="fill" name="container26" variant="default"
+                wrap="false" clipcontent="false">
+                <wm-button class="btn-filled-default" caption="No" type="button" name="button10"
+                    variant="filled:default" width="100%"></wm-button>
+                <wm-button class="btn-filled-primary" caption="Yes" type="button" name="button11"
+                    variant="filled:primary" width="100%"></wm-button>
+            </wm-container>
+        </wm-container>
+    </wm-dialog>
+</wm-page>

@@ -1,0 +1,252 @@
+{
+  "stvassetappdetailsVariable" : {
+    "_id" : "wm-stvassetappdetailsVariable-wm.Variable-1747209093571",
+    "name" : "stvassetappdetailsVariable",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "assetname" : "Asset",
+      "assetid" : "12321312"
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvConfigurationVariable" : {
+    "_id" : "wm-stvConfigurationVariable-wm.Variable-1747203625103",
+    "name" : "stvConfigurationVariable",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "showuplink" : true,
+      "showdownlink" : true,
+      "uplinkheadertitle" : "UpLink",
+      "uplinkheaderShow" : true,
+      "uplinkicon" : "bolt",
+      "downlinkheadertitle" : "Downlink",
+      "downlinkheadershow" : true,
+      "downlinkicon" : "bolt",
+      "isNac" : false
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvdownlinkSpeed" : {
+    "_id" : "wm-stvdownlinkSpeed-wm.Variable-1749210985588",
+    "name" : "stvdownlinkSpeed",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "dataValue" : ""
+    },
+    "type" : "string",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvMonteyBankRequest" : {
+    "_id" : "wm-stvMonteyBankRequest-wm.Variable-1749623988171",
+    "name" : "stvMonteyBankRequest",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ {
+      "target" : "device.ipv4Address.publicAddress",
+      "value" : "bind:Variables.stvRequestDetails.dataSet.ipV4Address"
+    }, {
+      "target" : "device.ipv4Address.publicPort",
+      "value" : "bind:0"
+    }, {
+      "target" : "device.phoneNumber",
+      "value" : "bind:Variables.stvRequestDetails.dataSet.phoneNumber"
+    } ],
+    "dataSet" : {
+      "device" : {
+        "phoneNumber" : "",
+        "networkAccessIdentifier" : "",
+        "ipv4Address" : {
+          "publicAddress" : "",
+          "privateAddress" : "",
+          "publicPort" : ""
+        },
+        "ipv6Address" : ""
+      }
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvQoSRetrieveSessionNac" : {
+    "_id" : "wm-stvQoSRetrieveSessionNac-wm.Variable-1749636528449",
+    "name" : "stvQoSRetrieveSessionNac",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ {
+      "target" : "device.ipv4Address.publicAddress",
+      "value" : "bind:Variables.stvRequestDetails.dataSet.ipV4Address"
+    }, {
+      "target" : "device.ipv4Address.publicPort",
+      "value" : "bind:0"
+    }, {
+      "target" : "device.phoneNumber",
+      "value" : "bind:Variables.stvRequestDetails.dataSet.ipV4Address"
+    } ],
+    "dataSet" : {
+      "device" : {
+        "phoneNumber" : "+36718978057",
+        "ipv4Address" : {
+          "publicAddress" : "117.35.4.105",
+          "publicPort" : 0
+        }
+      }
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvQOSSizes" : {
+    "_id" : "wm-stvQOSSizes-wm.Variable-1747203301680",
+    "name" : "stvQOSSizes",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "name" : "small",
+      "dataValue" : "s"
+    }, {
+      "name" : "medium",
+      "dataValue" : "m"
+    }, {
+      "name" : "large",
+      "dataValue" : "l"
+    }, {
+      "name" : "none",
+      "dataValue" : "n"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvRequestDetails" : {
+    "_id" : "wm-stvRequestDetails-wm.Variable-1747205505430",
+    "name" : "stvRequestDetails",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "phoneNumber" : "",
+      "networkAccessIdentifier" : "",
+      "ipV4Address" : ""
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvuplinkSpeed" : {
+    "_id" : "wm-stvuplinkSpeed-wm.Variable-1749210968476",
+    "name" : "stvuplinkSpeed",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "dataValue" : ""
+    },
+    "type" : "string",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvViews" : {
+    "_id" : "wm-stvViews-wm.Variable-1746708038990",
+    "name" : "stvViews",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "dataValue" : "speedometer"
+    }, {
+      "dataValue" : "ProgressBar"
+    } ],
+    "type" : "string",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "supportedLocale" : {
+    "_id" : "wm-wm.Variable1402640443182",
+    "name" : "supportedLocale",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataSet" : {
+      "en" : "English"
+    },
+    "type" : "string",
+    "isList" : false,
+    "saveInPhonegap" : false
+  },
+  "wsRetrieveSessions" : {
+    "_id" : "wm-wsRetrieveSessions-wm.ServiceVariable-1749623850178",
+    "name" : "wsRetrieveSessions",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "isList" : false,
+      "target" : "JsonNode",
+      "value" : "bind:Variables.stvMonteyBankRequest.dataSet",
+      "type" : "com.fasterxml.jackson.databind.JsonNode"
+    } ],
+    "type" : "com.wavemaker.utils.StandardResponse",
+    "service" : "qossessionretrieve",
+    "operation" : "callQoSRetrieveSessionsMonteybank",
+    "operationId" : "QossessionretrieveController_callQoSRetrieveSessionsMonteybank",
+    "serviceType" : "JavaService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "wsRetrieveSessionsonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "wsRetrieveSessionsonSuccess(variable, data, options)",
+    "onError" : "wsRetrieveSessionsonError(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false
+  },
+  "wsRetriveSessionsNac" : {
+    "_id" : "wm-wsRetriveSessionsNac-wm.ServiceVariable-1749636409538",
+    "name" : "wsRetriveSessionsNac",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "isList" : false,
+      "target" : "JsonNode",
+      "value" : "bind:Variables.stvQoSRetrieveSessionNac.dataSet",
+      "type" : "com.fasterxml.jackson.databind.JsonNode"
+    } ],
+    "type" : "com.wavemaker.utils.StandardResponse",
+    "service" : "qossessionretrieve",
+    "operation" : "callQoSRetrieveSessionsNAC",
+    "operationId" : "QossessionretrieveController_callQoSRetrieveSessionsMonteybank",
+    "serviceType" : "JavaService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "wsRetriveSessionsNaconBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "wsRetriveSessionsNaconSuccess(variable, data, options)",
+    "onError" : "wsRetriveSessionsNaconError(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false
+  }
+}

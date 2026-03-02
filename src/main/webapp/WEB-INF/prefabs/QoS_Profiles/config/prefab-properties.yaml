@@ -1,0 +1,37 @@
+app:
+  apiUrl: ""
+  cdnUrl: ""
+  environment:
+    X-RapidAPI-Host: "quality-of-service-on-demand.nokia.rapidapi.com"
+    X-RapidAPI-Key: "bd84b964f1msh0c3b3fb3e781d61p1c78c2jsnb366b5862354"
+    api_host: "quality-of-service-on-demand.nokia.rapidapi.com"
+    api_uri: "https://nac-mountebankapi.wavemakeronline.com/retrieve-sessions"
+    api_uri_nac: "https://quality-of-service-on-demand.p-eu.rapidapi.com/retrieve-sessions"
+    key:
+      store:
+        password: "wavemaker123"
+  prefabs:
+    lazyInit: "true"
+  proxy:
+    enabled: "false"
+    host: ""
+    password: ""
+    port: ""
+    urls:
+      exclude: ""
+      include: ""
+    username: ""
+  web:
+    compression:
+      enabled: "true"
+      mimetypes:
+        excludePatterns: "image/*,text/event-stream"
+        includePatterns: "*/*"
+      minsize: "65536"
+security:
+  general:
+    truststore:
+      config: "APPLICATION_AND_SYSTEM"
+      file: "classpath:keystore.jks"
+      fileType: "JKS"
+      password: "wavemaker123"

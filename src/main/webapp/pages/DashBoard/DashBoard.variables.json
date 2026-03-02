@@ -1,0 +1,150 @@
+{
+  "dbGetAllDeviceCategories" : {
+    "_id" : "wm-dbGetAllDeviceCategories-wm.ServiceVariable-1770972278937",
+    "name" : "dbGetAllDeviceCategories",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "size",
+      "value" : "20",
+      "type" : "string"
+    }, {
+      "target" : "page",
+      "value" : "1",
+      "type" : "string"
+    } ],
+    "type" : "qrGetAllDeviceCategoriesType.RootResponse",
+    "service" : "qrGetAllDeviceCategoriesType",
+    "operation" : "invoke",
+    "operationId" : "qrGetAllDeviceCategoriesType_invoke",
+    "operationType" : "get",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeDatasetReady" : "dbGetAllDeviceCategoriesonBeforeDatasetReady(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "qrGetAllDeviceCategoriesType"
+  },
+  "DBGetDevices" : {
+    "_id" : "wm-DBGetDevices-wm.ServiceVariable-1770972573342",
+    "name" : "DBGetDevices",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "size",
+      "value" : "20",
+      "type" : "string"
+    }, {
+      "target" : "page",
+      "value" : "1",
+      "type" : "string"
+    } ],
+    "type" : "GetAllDevices.RootResponse",
+    "service" : "GetAllDevices",
+    "operation" : "invoke",
+    "operationId" : "GetAllDevices_invoke",
+    "operationType" : "get",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onSuccess" : "DBGetDevicesonSuccess(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "GetAllDevices"
+  },
+  "stvDeviceCatagories" : {
+    "_id" : "wm-stvDeviceCatagories-wm.Variable-1770972366092",
+    "name" : "stvDeviceCatagories",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "name" : "Live Streaming Cameras",
+      "class" : "dc-cameras",
+      "progressType" : "warning"
+    }, {
+      "name" : "Mobile Maintenance Tablets",
+      "class" : "dc-mobile",
+      "progressType" : "success"
+    }, {
+      "name" : "RFID Wristband",
+      "class" : "dc-wristband",
+      "progressType" : "info"
+    }, {
+      "name" : "Vehicle Tracking",
+      "class" : "dc-vehicletracking",
+      "progressType" : "default"
+    }, {
+      "name" : "Wearable Camera",
+      "class" : "dc-wearablecamera",
+      "progressType" : "danger"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "svGetAlertsAllCategories" : {
+    "_id" : "wm-svGetAlertsAllCategories-wm.ServiceVariable-1770973606072",
+    "name" : "svGetAlertsAllCategories",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "size",
+      "value" : "20",
+      "type" : "string"
+    }, {
+      "target" : "page",
+      "value" : "1",
+      "type" : "string"
+    } ],
+    "type" : "getAlertsAllCategories.RootResponse",
+    "service" : "getAlertsAllCategories",
+    "operation" : "invoke",
+    "operationId" : "getAlertsAllCategories_invoke",
+    "operationType" : "get",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onSuccess" : "svGetAlertsAllCategoriesonSuccess(variable, data, options)",
+    "startUpdate" : true,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "getAlertsAllCategories"
+  },
+  "wsGetdeviceAggregator" : {
+    "_id" : "wm-wsGetdeviceAggregator-wm.ServiceVariable-1770973370214",
+    "name" : "wsGetdeviceAggregator",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ ],
+    "type" : "getDeviceAggregator.RootResponse",
+    "service" : "getDeviceAggregator",
+    "operation" : "invoke",
+    "operationId" : "getDeviceAggregator_invoke",
+    "operationType" : "post",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onSuccess" : "wsGetdeviceAggregatoronSuccess(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "getDeviceAggregator"
+  }
+}

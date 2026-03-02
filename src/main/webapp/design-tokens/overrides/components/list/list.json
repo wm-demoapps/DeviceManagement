@@ -1,0 +1,51 @@
+{
+  "list" : {
+    "appearances" : {
+      "device-list-dark" : {
+        "mapping" : {
+          "background" : {
+            "color" : {
+              "value" : "{color.background.@.value}"
+            }
+          },
+          "padding" : {
+            "top" : {
+              "value" : "{space.4.value}"
+            },
+            "bottom" : {
+              "value" : "{space.4.value}"
+            },
+            "left" : {
+              "value" : "{space.4.value}"
+            },
+            "right" : {
+              "value" : "{space.4.value}"
+            }
+          },
+          "border" : {
+            "style" : {
+              "value" : "{border.style.base.value}"
+            },
+            "width" : {
+              "value" : "{border.width.0.value}"
+            },
+            "color" : {
+              "value" : "transparent"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          }
+        }
+      }
+    },
+    "meta" : {
+      "appearances" : {
+        "device-list-dark" : {
+          "source" : "aira",
+          "description" : "Dark themed device list with background color and spacing for vertical device cards"
+        }
+      }
+    }
+  }
+}

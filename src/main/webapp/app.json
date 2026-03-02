@@ -1,0 +1,13 @@
+{
+  "expo" : {
+    "ios" : {
+      "infoPlist" : {
+        "NSFaceIDUsageDescription" : "This app uses Face ID to authenticate you for secure login."
+      }
+    },
+    "android" : {
+      "permissions" : [ "USE_BIOMETRIC", "USE_FINGERPRINT" ]
+    },
+    "plugins" : [ [ "expo-local-authentication" ] ]
+  }
+}

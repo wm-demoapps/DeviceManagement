@@ -1,0 +1,34 @@
+{
+  "QossessionretrieveController_callQoSRetrieveSessionsMonteybank" : {
+    "id" : "QossessionretrieveController_callQoSRetrieveSessionsMonteybank",
+    "crudOperationId" : null,
+    "service" : "qossessionretrieve",
+    "controller" : "QossessionretrieveController",
+    "operationType" : null,
+    "type" : "org.springframework.http.ResponseEntity",
+    "wmServiceOperationInfo" : {
+      "name" : "callQoSRetrieveSessionsMonteybank",
+      "methodType" : "post",
+      "relativePath" : "/qossessionretrieve/callQoSRetrieveSessionsMonteybank",
+      "directPath" : null,
+      "httpMethod" : "post",
+      "parameters" : [ {
+        "name" : "JsonNode",
+        "parameterType" : "body",
+        "required" : true,
+        "type" : "com.fasterxml.jackson.databind.JsonNode",
+        "readOnly" : false,
+        "contentType" : null
+      } ],
+      "definitions" : { },
+      "produces" : null,
+      "consumes" : null,
+      "proxySettings" : {
+        "web" : true,
+        "mobile" : true,
+        "withCredentials" : false
+      },
+      "securityDefinitions" : [ ]
+    }
+  }
+}

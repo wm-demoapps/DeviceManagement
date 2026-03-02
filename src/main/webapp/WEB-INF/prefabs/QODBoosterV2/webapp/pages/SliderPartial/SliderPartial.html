@@ -1,0 +1,162 @@
+<wm-partial name="partial1">
+    <wm-layoutgrid name="layoutgrid1">
+        <wm-gridrow name="gridrow1">
+            <wm-gridcolumn columnwidth="12" name="gridcolumn1">
+                <wm-label class="h3 font-bold with-top" type="p" name="QOD_Booster_Header_Label"
+                    caption="bind:Prefab.appLocale.QOD_BOOST_BUTTON_LABEL"></wm-label>
+            </wm-gridcolumn>
+        </wm-gridrow>
+        <wm-gridrow name="gridrow2">
+            <wm-gridcolumn columnwidth="12" name="gridcolumn3">
+                <wm-label padding="unset" class="device-name-label with-top" type="p" name="deviceName"
+                    caption="bind:Prefab.devicename"></wm-label>
+            </wm-gridcolumn>
+        </wm-gridrow>
+        <wm-gridrow name="gridrow9">
+            <wm-gridcolumn columnwidth="12" name="gridcolumn11">
+                <wm-container name="QodSizeRefContainer">
+                    <wm-label padding="unset" class="device-name-label with-top" type="p" name="sizerefLabel"
+                        caption="bind:Prefab.appLocale.size_dis_Label" show="bind:Prefab.showlegend"></wm-label>
+                    <wm-list listclass="list-group" itemclass="list-group-item" template="true"
+                        template-name="Action List" itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list"
+                        statehandler="URL" name="stvQODslidersizemappingList1"
+                        dataset="bind:Variables.stvQODslidersizemapping.dataSet" navigation="None" show="false">
+                        <wm-listtemplate layout="inline" name="listtemplate2_1">
+                            <wm-container class="media-body" padding="unset unset unset 1.25em" name="container14">
+                                <wm-label name="Name" class="p media-heading"
+                                    caption="bind:Widgets.stvQODslidersizemappingList1.currentItem.displayName+&quot; - &quot;+Widgets.stvQODslidersizemappingList1.currentItem.range"
+                                    fontsize="1.143" fontunit="em"></wm-label>
+                            </wm-container>
+                        </wm-listtemplate>
+                    </wm-list>
+                </wm-container>
+            </wm-gridcolumn>
+        </wm-gridrow>
+        <wm-gridrow name="gridrow3">
+            <wm-gridcolumn columnwidth="12" name="gridcolumn5" padding="0px unset unset unset">
+                <wm-container name="uplinkContainer" show="bind:Prefab.showuplink">
+                    <wm-label padding="unset" class="p f-xs font-semibold" type="p" name="QOD_uplink_header_Label"
+                        caption="bind:Prefab.appLocale.QOD_Uplink_Header_Label"></wm-label>
+                    <wm-composite name="composite1">
+                        <wm-container class="col-md-12" name="container2">
+                            <wm-slider name="slider1" minvalue="0" maxvalue="3" step="1"
+                                datavalue="bind:uplinkDefaultvalue | stringToNumber"
+                                on-change="slider1Change($event, widget, newVal, oldVal)"
+                                class="app-slider  qod-slider"></wm-slider>
+                            <wm-linearlayout direction="row" spacing="4" padding="8px 0px unset 26px"
+                                name="linearlayout1" class="d-flex">
+                                <wm-linearlayoutitem name="linearlayoutitem1" flexgrow="1">
+                                    <wm-label padding="unset" class="p" type="p" caption="" name="label11" fontsize="8">
+                                    </wm-label>
+                                </wm-linearlayoutitem>
+                                <wm-linearlayoutitem flexgrow="1" name="linearlayoutitem2" horizontalalign="center">
+                                    <wm-label padding="unset" class="p" type="p" name="label8" caption="Small"
+                                        fontsize="8"></wm-label>
+                                </wm-linearlayoutitem>
+                                <wm-linearlayoutitem name="linearlayoutitem9" flexgrow="1" horizontalalign="center">
+                                    <wm-label padding="unset" class="p" type="p" name="label9" caption="Medium"
+                                        fontsize="8" margin="unset unset unset 12px"></wm-label>
+                                </wm-linearlayoutitem>
+                                <wm-linearlayoutitem name="linearlayoutitem3" flexgrow="1" horizontalalign="right">
+                                    <wm-label padding="unset" class="p" type="p" name="label10" caption="Large"
+                                        fontsize="8" width="80%"></wm-label>
+                                </wm-linearlayoutitem>
+                            </wm-linearlayout>
+                        </wm-container>
+                    </wm-composite>
+                </wm-container>
+            </wm-gridcolumn>
+        </wm-gridrow>
+        <wm-gridrow name="gridrow4">
+            <wm-gridcolumn columnwidth="12" name="gridcolumn4">
+                <wm-container name="downlinkContainer" show="bind:Prefab.showdownlink">
+                    <wm-label padding="unset" class="p f-xs font-semibold" type="p" name="label4"
+                        caption="bind:Prefab.appLocale.QOD_DOWNLINK_HEADER_LABEL"></wm-label>
+                    <wm-composite name="composite2">
+                        <wm-container class="col-md-12" name="container4">
+                            <wm-slider name="slider2" minvalue="0" maxvalue="3" step="1"
+                                datavalue="bind:dowmlinkDefaultvalue | stringToNumber"
+                                on-change="slider2Change($event, widget, newVal, oldVal)" class="app-slider qod-slider">
+                            </wm-slider>
+                            <wm-linearlayout direction="row" spacing="4" padding="8px 0px unset 26px" class="d-flex"
+                                name="linearlayout2">
+                                <wm-linearlayoutitem flexgrow="1" name="linearlayoutitem5">
+                                    <wm-label padding="unset" class="p" type="p" caption="" fontsize="8" name="label12">
+                                    </wm-label>
+                                </wm-linearlayoutitem>
+                                <wm-linearlayoutitem flexgrow="1" horizontalalign="center" name="linearlayoutitem6">
+                                    <wm-label padding="unset" class="p" type="p" caption="Small" fontsize="8"
+                                        name="label13"></wm-label>
+                                </wm-linearlayoutitem>
+                                <wm-linearlayoutitem flexgrow="1" horizontalalign="center" name="linearlayoutitem7">
+                                    <wm-label padding="unset" class="p" type="p" caption="Medium" fontsize="8"
+                                        margin="unset unset unset 12px" name="label14"></wm-label>
+                                </wm-linearlayoutitem>
+                                <wm-linearlayoutitem flexgrow="1" horizontalalign="right" name="linearlayoutitem8">
+                                    <wm-label padding="unset" class="p" type="p" caption="Large" fontsize="8"
+                                        width="80%" name="label15"></wm-label>
+                                </wm-linearlayoutitem>
+                            </wm-linearlayout>
+                        </wm-container>
+                    </wm-composite>
+                </wm-container>
+            </wm-gridcolumn>
+        </wm-gridrow>
+        <wm-gridrow name="gridrow5">
+            <wm-gridcolumn columnwidth="12" name="gridcolumn5_1">
+                <wm-container name="DurationContainer">
+                    <wm-label padding="unset" class="p f-xs font-semibold" type="p" name="DurationLabel"
+                        caption="bind:Prefab.appLocale.Duration_Header_Label"></wm-label>
+                </wm-container>
+            </wm-gridcolumn>
+        </wm-gridrow>
+        <wm-gridrow name="gridrow7">
+            <wm-gridcolumn columnwidth="12" name="gridcolumn7">
+                <wm-container name="timeselectionContainer"></wm-container>
+                <wm-list listclass="list-group" itemclass="list-group-item" template="true" template-name="Action List"
+                    itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list duration-list" statehandler="URL"
+                    name="stvTimeOptionsList1" dataset="bind:Variables.stvTimeOptions.dataSet" navigation="Basic"
+                    direction="horizontal" show="bind:Prefab.showtiomeselection" selectfirstitem="true"
+                    on-reorder="stvTimeOptionsList1Reorder($event, $data, $changedItem)">
+                    <wm-listtemplate layout="inline" name="listtemplate2">
+                        <wm-container class="media-body" name="container12">
+                            <wm-button class="btn-default custom-btn"
+                                caption="bind:Widgets.stvTimeOptionsList1.currentItem.displayName" type="button"
+                                margin="unset" name="button10"
+                                on-click="button10Click($event, widget, item, currentItemWidgets)"></wm-button>
+                        </wm-container>
+                    </wm-listtemplate>
+                </wm-list>
+            </wm-gridcolumn>
+            <!-- <wm-gridcolumn columnwidth="3" name="gridcolumn8">
+<wm-container name="customContainer" show="bind:Prefab.showcustom &amp;&amp; pageParams.timeselection">
+<wm-button class="btn-default" caption="bind:Prefab.appLocale.Duration_Custom_Label" type="button"
+                        margin="unset" name="customButton"></wm-button></wm-container></wm-gridcolumn> -->
+        </wm-gridrow>
+        <wm-gridrow name="gridrow8">
+            <wm-gridcolumn columnwidth="6" name="gridcolumn9" padding="unset 5px unset unset">
+                <wm-container name="minuteContianer">
+                    <wm-composite name="composite3" class="col-md-12">
+                        <wm-container name="DurationMinutes" show="bind:!Prefab.showtiomeselection||Prefab.showcustom"
+                            width="100%">
+                            <wm-select name="minutesSelect" datafield="values"
+                                dataset="bind:Variables.stvQODDurationMinutes.dataSet" displayfield="displayName"
+                                on-change="minutesSelectChange($event, widget, newVal, oldVal)" class="select-qod">
+                            </wm-select>
+                        </wm-container>
+                    </wm-composite>
+                </wm-container>
+            </wm-gridcolumn>
+            <wm-gridcolumn columnwidth="6" name="gridcolumn10" padding="unset unset unset 5px">
+                <wm-composite name="composite4" class="col-md-12">
+                    <wm-container name="DurationHoursContainer"
+                        show="bind:!Prefab.showtiomeselection||Prefab.showcustom" width="100%">
+                        <wm-select name="select2" dataset="bind:Variables.stvQODDurationHours.dataSet" datafield="value"
+                            displayfield="displayName" on-change="select2Change($event, widget, newVal, oldVal)"
+                            class="select-qod"></wm-select>
+                    </wm-container>
+                </wm-composite>
+            </wm-gridcolumn>
+        </wm-gridrow>
+    </wm-layoutgrid>
+</wm-partial>

@@ -1,0 +1,46 @@
+[ {
+  "name" : "Common",
+  "type" : "PARTIAL",
+  "params" : [ ]
+}, {
+  "name" : "DashBoard",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "DeviceDetails",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "DeviceListPartial",
+  "type" : "PARTIAL",
+  "params" : [ ]
+}, {
+  "name" : "Devices",
+  "type" : "PAGE",
+  "params" : [ {
+    "name" : "devicesType",
+    "type" : "string"
+  }, {
+    "name" : "categoryName",
+    "type" : "string"
+  } ]
+}, {
+  "name" : "HeaderPartial",
+  "type" : "PARTIAL",
+  "params" : [ {
+    "name" : "navbarTitle",
+    "type" : "string"
+  } ]
+}, {
+  "name" : "Login",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "Main",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "leftnav",
+  "type" : "LEFTNAV",
+  "params" : [ ]
+} ]
